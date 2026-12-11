@@ -11,15 +11,10 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/Android--first-3DDC84?logo=android&logoColor=white" alt="Android-first" />
-    <img src="https://img.shields.io/badge/Linux-Termux%20%7C%20PRoot-1793D1?logo=linux&logoColor=white" alt="Linux and Termux" />
-    <img src="https://img.shields.io/badge/Open%20Source-Projects-blue?logo=github" alt="Open source projects" />
-    <img src="https://img.shields.io/badge/AI-Hybrid%20Workflow-7B61FF" alt="AI hybrid workflow" />
-  </p>
-
-  <p>
-    <img src="https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude by Anthropic" />
-    <img src="https://img.shields.io/badge/OpenAI-Platform-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+    <img src="https://img.shields.io/badge/Android--first-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android-first" />
+    <img src="https://img.shields.io/badge/Linux-Termux%20%7C%20PRoot-1793D1?style=for-the-badge&logo=linux&logoColor=white" alt="Linux and Termux" />
+    <img src="https://img.shields.io/badge/Open%20Source-Projects-blue?style=for-the-badge&logo=github&logoColor=white" alt="Open source projects" />
+    <img src="https://img.shields.io/badge/AI-Hybrid%20Workflow-7B61FF?style=for-the-badge" alt="AI hybrid workflow" />
   </p>
 
   <p>
@@ -30,34 +25,29 @@
 
 ---
 
-<h1 align="center">👋 Hi, I'm 海鹏 鸟神 — HyperGaruda</h1>
+## ⚡ 30-Second Read
 
-<p align="center"><i>“Pushing The Limits for Better.”</i></p>
+> **Who:** 海鹏 鸟神 — **HyperGaruda** ([@Hanzet22](https://github.com/Hanzet22)), TKJ (computer networking) student.
+> **What I do:** build open-source tools — security-audit workflows, scraping workbenches, super-resolution inference, and web projects — Android-first with Termux + PRoot Linux.
+> **Flagship:** [Security-Audit-MCP-Ver](https://github.com/Hanzet22/Security-Audit-MCP-Ver) · [FurFinder](https://github.com/Hanzet22/FurFinder) · [Sekereper](https://github.com/Hanzet22/Sekereper) · [HG-ESR-NET](https://github.com/Hanzet22/HG-ESR-NET).
+> **AI:** hybrid workflows across ChatGPT, Claude, Copilot, Mistral, Qwen, DeepSeek, GLM, and more — see [All Around the AI World](#-all-around-the-ai-world).
+> **Working with me:** use a public repo issue or [email](mailto:hypergarudatkj@gmail.com). Status labels describe development state, **not** release promises.
+> **Motto:** *Pushing The Limits for Better.*
 
-<p align="center">
-  💻 TKJ Student • Networking & Linux Learner<br/>
-  🧩 Open-source Projects • MCP Tools • Web Development<br/>
-  🎨 Digital Creativity • 🏎️ Motorsport Enthusiast
-</p>
-
-<p align="center">
-  <b>🌐 All links:</b> <a href="https://hypergaruda-next.netlify.app/">HyperGaruda Link Hub ↗</a>
-</p>
+**Navigate:** [About](#-about) · [Featured Projects](#-featured-projects) · [Projects & Experiments](#-projects--experiments) · [All Around the AI World](#-all-around-the-ai-world) · [RTD & CI](#-rtd--ci) · [Skills](#-skills--learning) · [Current Focus](#-current-focus) · [Statistics](#-github-statistics) · [Academic & Socials](#-academic-identity) · [Contact](#-socials--contact) · [Credits](#-credits--upstream-acknowledgements) · [Takedown Notice](#-rights-attribution--takedown-notice)
 
 ---
 
-## 👨‍💻 About
+## 👋 About
 
-I'm a vocational student exploring technology through practical projects, experimentation, documentation, and open-source development.
+I'm a vocational (SMK) TKJ student exploring technology through practical projects, experimentation, documentation, and open-source development.
 
-My main interests include:
-
-- 🌐 Computer networking, infrastructure, and Linux.
-- 🧩 Developer tools, MCP integrations, and read-only security workflows.
-- 🤖 AI-assisted development and machine-learning experiments.
-- 🕸️ Web applications, automation, and data tooling.
-- 🎨 Digital creativity, motion graphics, and editing.
-- 🏎️ Motorsport technology, FIA WEC, IMSA, and Gran Turismo.
+- 🌐 **Networking & infrastructure** — IPv4/IPv6, LAN fundamentals, routing and switching.
+- 🧩 **Developer tooling** — MCP integrations and read-only security-audit workflows.
+- 🤖 **AI-assisted development** — hybrid workflows and machine-learning experiments.
+- 🕹️ **Web applications** — automation, data tooling, and site builds.
+- 🎨 **Digital creativity** — motion graphics, GFX, and editing.
+- 🏎️ **Motorsport** — FIA WEC, IMSA, and Gran Turismo.
 
 I prefer learning by building, testing, documenting, and improving projects step by step.
 
@@ -65,109 +55,107 @@ I prefer learning by building, testing, documenting, and improving projects step
 
 ## 🚀 Featured Projects
 
-| Project | Purpose | Status |
+| Project | Purpose | Status / Tracking |
 |---|---|---|
-| [Security-Audit-MCP-Ver](https://github.com/Hanzet22/Security-Audit-MCP-Ver) | Read-only, evidence-led source-code security audit workflow exposed through MCP. | **v0.3.1 released** |
-| [FurFinder](https://github.com/Hanzet22/FurFinder) | Global furry-community discovery platform with source transparency, moderation, and privacy safeguards. | **MVP development** |
-| [Sekereper](https://github.com/Hanzet22/Sekereper) | HANZET-SCRAPER: modular HTTP(S) scraping and crawl workbench with structured exports and URL safety controls. | **v3.7.0** |
-| [HG-ESR-NET](https://github.com/Hanzet22/HG-ESR-NET) | Universal image super-resolution inference engine with automatic architecture detection. | **v1.2.0** |
-| [HyperAI Backend](https://github.com/Hanzet22/hyperai-openrouter-backend) | AI web-client backend using Vercel Functions and OpenRouter. | **Temporarily delayed** |
-| [FurCon Compliance Audit](https://github.com/Hanzet22/furcon-compliance-audit) | Hermes Agent skill for preliminary reviews of furry convention Terms & Conditions and Codes of Conduct. | **v1.2.0** |
+| [Security-Audit-MCP-Ver](https://github.com/Hanzet22/Security-Audit-MCP-Ver) | Read-only, evidence-led source-code security audit workflow exposed through MCP. | **v0.3.1** · [Releases](https://github.com/Hanzet22/Security-Audit-MCP-Ver/releases) · [Issues](https://github.com/Hanzet22/Security-Audit-MCP-Ver/issues) |
+| [FurFinder](https://github.com/Hanzet22/FurFinder) | Global furry-community discovery platform with source transparency, moderation, and privacy safeguards. | **MVP development** · [Issues](https://github.com/Hanzet22/FurFinder/issues) |
+| [Sekereper](https://github.com/Hanzet22/Sekereper) | HANZET-SCRAPER: modular HTTP(S) scraping and crawl workbench with structured exports and URL safety controls. | **v3.7.0** · [Releases](https://github.com/Hanzet22/Sekereper/releases) · [Changelog](https://github.com/Hanzet22/Sekereper/blob/main/CHANGELOG.md) |
+| [HG-ESR-NET](https://github.com/Hanzet22/HG-ESR-NET) | Universal image super-resolution inference engine with automatic architecture detection. | **v1.2.0** · [Releases](https://github.com/Hanzet22/HG-ESR-NET/releases) · [Version history](https://github.com/Hanzet22/HG-ESR-NET/blob/main/VERSION.md) |
+| [FurCon Compliance Audit](https://github.com/Hanzet22/furcon-compliance-audit) | Hermes Agent skill for preliminary reviews of furry convention Terms & Conditions and Codes of Conduct. | **v1.2.0** · [Releases](https://github.com/Hanzet22/furcon-compliance-audit/releases) · [Changelog](https://github.com/Hanzet22/furcon-compliance-audit/blob/main/CHANGELOG.md) |
+| [HyperAI Backend](https://github.com/Hanzet22/hyperai-openrouter-backend) | AI web-client backend using Vercel Functions and OpenRouter. | **Temporarily delayed** · [Issues](https://github.com/Hanzet22/hyperai-openrouter-backend/issues) |
 
-## 📡 Project Status & Releases
+Release and tag pages are the source of truth for published versions. Status labels describe the current development state, not a promised release date. Definitions and the expanded tracker live in [PROJECT_STATUS.md](./PROJECT_STATUS.md).
 
-Project status is maintained as a concise overview, not a guarantee of release dates or service availability.
-
-| Project | Status / release tracking |
-|---|---|
-| Security-Audit-MCP-Ver | [Releases](https://github.com/Hanzet22/Security-Audit-MCP-Ver/releases) · [Issues](https://github.com/Hanzet22/Security-Audit-MCP-Ver/issues) |
-| FurFinder | [Development](https://github.com/Hanzet22/FurFinder) · [Issues](https://github.com/Hanzet22/FurFinder/issues) |
-| Sekereper | [Releases](https://github.com/Hanzet22/Sekereper/releases) · [Changelog](https://github.com/Hanzet22/Sekereper/blob/main/CHANGELOG.md) |
-| HG-ESR-NET | [Releases](https://github.com/Hanzet22/HG-ESR-NET/releases) · [Version history](https://github.com/Hanzet22/HG-ESR-NET/blob/main/VERSION.md) |
-| HyperAI Backend | [Repository](https://github.com/Hanzet22/hyperai-openrouter-backend) · [Issues](https://github.com/Hanzet22/hyperai-openrouter-backend/issues) |
-| FurCon Compliance Audit | [Releases](https://github.com/Hanzet22/furcon-compliance-audit/releases) · [Changelog](https://github.com/Hanzet22/furcon-compliance-audit/blob/main/CHANGELOG.md) |
-
-See [PROJECT_STATUS.md](./PROJECT_STATUS.md) for the status definitions and the expanded project tracker.
+> **⚠️ Development Notice** — several projects are temporarily delayed because my OpenRouter token access is currently unavailable / disrupted. Development resumes as access is restored. This may affect AI-powered features and related timelines.
 
 ---
 
-## 📡 Project Status & Release Tracking
+## 🧪 Projects & Experiments
 
-| Project | Status | Version / tracking |
-|---|---|---|
-| [Security-Audit-MCP-Ver](https://github.com/Hanzet22/Security-Audit-MCP-Ver) | Released | v0.3.1 · [Releases](https://github.com/Hanzet22/Security-Audit-MCP-Ver/releases) · [Tags](https://github.com/Hanzet22/Security-Audit-MCP-Ver/tags) |
-| [FurFinder](https://github.com/Hanzet22/FurFinder) | Active development · Web MVP | [Releases](https://github.com/Hanzet22/FurFinder/releases) · [Tags](https://github.com/Hanzet22/FurFinder/tags) |
-| [Sekereper](https://github.com/Hanzet22/Sekereper) | Maintained · experimental | v3.7.0 · [Releases](https://github.com/Hanzet22/Sekereper/releases) · [Tags](https://github.com/Hanzet22/Sekereper/tags) |
-| [HG-ESR-NET](https://github.com/Hanzet22/HG-ESR-NET) | Released | v1.2.0 · [Releases](https://github.com/Hanzet22/HG-ESR-NET/releases) · [Tags](https://github.com/Hanzet22/HG-ESR-NET/tags) |
-| [HyperAI Backend](https://github.com/Hanzet22/hyperai-openrouter-backend) | Development delayed | [Releases](https://github.com/Hanzet22/hyperai-openrouter-backend/releases) · [Tags](https://github.com/Hanzet22/hyperai-openrouter-backend/tags) |
-| [FurCon Compliance Audit](https://github.com/Hanzet22/furcon-compliance-audit) | Maintained · v1.2.0 | [Releases](https://github.com/Hanzet22/furcon-compliance-audit/releases) · [Tags](https://github.com/Hanzet22/furcon-compliance-audit/tags) |
+### Web, sites & RTD builds
+- [SMKN 1 Mandau RTD](https://github.com/TKJ-Team-SMKN1/smkn1mandau-replika-rtd) — independent school-website replica ([Replica site](https://smkn1mandau.vercel.app/) · [Original](https://smkn1mandau.sch.id/)).
+- [SMKN 1 Mandau Site](https://github.com/Hanzet22/smkn1mandau-site) — draft version of the [RTD](https://github.com/TKJ-Team-SMKN1/smkn1mandau-replika-rtd) build.
+- [IWAG replika RTD](https://github.com/Hanzet22/IWAG-replika-rtd) — another RTD rebuild experiment.
+- [BNB Real-Time Timeline](https://github.com/Hanzet22/bnb-real-time-timeline) · [BSC Grid Next](https://github.com/Hanzet22/bsc-grid-next) · [Gabut Web GL Aja](https://github.com/Hanzet22/gabut-web-gl-aja).
+- [hypergaruda-API](https://github.com/Hanzet22/hypergaruda-API) · [Custom-UI-HTML](https://github.com/Hanzet22/Custom-UI-HTML) — API and custom-UI experiments.
 
-Release and tag pages are the source of truth for published versions. Status labels describe the current development state, not a promised release date.
+### AI, image & audio
+- [Custom Inference Universal](https://github.com/Hanzet22/Custom-Inference-Universal) · [Inference Modification](https://github.com/Hanzet22/Inference-Modification) — earlier super-resolution stages that led to HG-ESR-NET.
+- [LTX-Video-Upscaler](https://github.com/Hanzet22/LTX-Video-Upscaler) — video upscaling experiments.
+- [GAN-Furry-Art-Photo](https://github.com/Hanzet22/GAN-Furry-Art-Photo) — GAN-generated art experiments.
+- [LOD-Audio](https://github.com/Hanzet22/LOD-Audio) — combining several audio technologies into one JavaScript build.
 
----
+### Utilities & tooling
+- [hg-alpine-packages](https://github.com/Hanzet22/hg-alpine-packages) — my Alpine Linux packages.
+- [GitHub Stats Extended](https://github.com/Hanzet22/github-stats-extended) — forked stats engine powering the charts below.
+- [YouTube Downloader](https://github.com/Hanzet22/YouTube-Downloader) — Colab audio downloader with yt-dlp + FFmpeg · [Simple variant](https://github.com/Hanzet22/YouTube-Downloader-simple).
+- [HG-Plugin-Utils](https://github.com/Hanzet22/HG-Plugin-Utils) · [tg-assets](https://github.com/Hanzet22/tg-assets) · [FORGE-TS](https://github.com/Hanzet22/FORGE-TS) · [ExambroDX](https://github.com/Hanzet22/ExambroDX).
 
-## 🧪 Other Projects & Experiments
+### App research & forensics documentation
+- [JMoF-App-Rec](https://github.com/Hanzet22/JMoF-App-Rec) · [JMoF APK Forensic Investigation](https://github.com/Hanzet22/JMoF-APK-Forensic-Investigation) · [Split-APK variant](https://github.com/Hanzet22/JMoF-APK-Forensic-Investigation-Split) · [Dumper-Metadata](https://github.com/Hanzet22/Dumper-Metadata) — unpacking and metadata documentation of the JMoF app versions.
 
-### AI, image processing, and utilities
-- [YouTube Downloader](https://github.com/Hanzet22/YouTube-Downloader) — Google Colab audio downloader using yt-dlp and FFmpeg.
-- [Custom Inference Universal](https://github.com/Hanzet22/Custom-Inference-Universal) — earlier stage in my super-resolution development.
-- [Inference Modification](https://github.com/Hanzet22/Inference-Modification) — experimental inference modifications.
-- [Gatau-ini-apaan-](https://github.com/Hanzet22/Gatau-ini-apaan-) — an early super-resolution development experiment.
-- [hypergaruda-API](https://github.com/Hanzet22/hypergaruda-API) — API integration experiment.
+### Networking & security learning (forks)
+- [esp8266_deauther](https://github.com/Hanzet22/esp8266_deauther) · [ESP8266 EvilTwin (forked)](https://github.com/Hanzet22/ESP8266-EvilTwin-Forked-) · [NETHERCAP](https://github.com/Hanzet22/NETHERCAP) — Wi-Fi security learning platforms.
+- [SpiderFoot](https://github.com/Hanzet22/spiderfoot) · [FptnClient-Android-Forked](https://github.com/Hanzet22/FptnClient-Android-Forked) · [Cailin-Asistent-mod](https://github.com/Hanzet22/Cailin-Asistent-mod) — OSINT, VPN, and assistant-bot studies.
 
-### Web projects
-- [BNB Real-Time Timeline](https://github.com/Hanzet22/bnb-real-time-timeline)
-- [Gabut Web GL Aja](https://github.com/Hanzet22/gabut-web-gl-aja)
-- [BSC Grid Next](https://github.com/Hanzet22/bsc-grid-next)
-- [SMKN 1 Mandau RTD](https://github.com/TKJ-Team-SMKN1/smkn1mandau-replika-rtd) — Independent school-website replica built under the Replica Technical Development approach.
-- [SMKN 1 Mandau Site](https://github.com/Hanzet22/smkn1mandau-site) — Draft Version of [RTD](https://github.com/TKJ-Team-SMKN1/smkn1mandau-replika-rtd)
-
-Other repositories include Android experiments, app research, metadata tooling, and networking-related learning projects. Some are archived, experimental, or maintained as historical references rather than active products.
+Other repositories include Android experiments, metadata tooling, and networking-related learning projects. Some are archived, experimental, or maintained as historical references rather than active products.
 
 ---
 
-## 🤝 Upstream Credits & Acknowledgements
+## 🤖 All Around the AI World
 
-I build on open-source projects, published research, and community contributions. Relevant upstream projects and maintainers are credited in each repository's `ATTRIBUTIONS.md`; these acknowledgements do **not** imply sponsorship, partnership, or endorsement.
+The AI platforms, models, and labs I use, test, or explore across my hybrid development workflows. Listing here does **not** imply affiliation, partnership, or endorsement.
 
-- **Super-resolution upstream projects and maintainers:** [@xinntao](https://github.com/xinntao), [@XPixelGroup](https://github.com/XPixelGroup), [@chaiNNer-org](https://github.com/chaiNNer-org), [@joeyballentine](https://github.com/joeyballentine), [@RunDevelopment](https://github.com/RunDevelopment), and [@bilibili](https://github.com/bilibili).
-- **Upstream feedback acknowledgement:** [@2ji3150](https://github.com/2ji3150) is thanked in the [upstream Real-ESRGAN feedback notes](https://github.com/xinntao/Real-ESRGAN/blob/master/docs/feedback.md) for feedback linked to [issue #131](https://github.com/xinntao/Real-ESRGAN/issues/131). This is an upstream acknowledgement, not evidence of a contribution to HG-ESR-NET.
-- **Security-audit workflow reference:** [@cloudflare](https://github.com/cloudflare) — upstream material and license notices are documented in Security-Audit-MCP-Ver.
-- **Scraping/runtime dependencies:** [@cheeriojs](https://github.com/cheeriojs), [@motdotla](https://github.com/motdotla), [@expressjs](https://github.com/expressjs), [@whitequark](https://github.com/whitequark), and [@microsoft](https://github.com/microsoft).
+<div align="center">
 
-Please check each project's attribution and license files for the exact scope of material used. If an account or attribution is inaccurate, let me know so it can be corrected.
+  [![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white)](https://chatgpt.com)
+  [![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://claude.ai)
+  [![Copilot](https://img.shields.io/badge/Copilot-1F6FEB?style=for-the-badge&logo=githubcopilot&logoColor=white)](https://github.com/features/copilot)
+  [![Meta AI](https://img.shields.io/badge/Meta%20AI-0668E1?style=for-the-badge&logo=meta&logoColor=white)](https://www.meta.ai)
 
+  [![Cohere](https://img.shields.io/badge/Cohere-39594D?style=for-the-badge&logo=cohere&logoColor=white)](https://cohere.com)
+  [![Thinking Machines](https://img.shields.io/badge/Thinking%20Machines-111827?style=for-the-badge)](https://thinkingmachines.ai)
+  [![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA%20Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://build.nvidia.com)
+  [![Kimi](https://img.shields.io/badge/Kimi-0F62FE?style=for-the-badge)](https://www.kimi.com)
 
+  [![Mistral](https://img.shields.io/badge/Mistral-FA520F?style=for-the-badge&logo=mistralai&logoColor=white)](https://mistral.ai)
+  [![Z AI GLM](https://img.shields.io/badge/Z%20AI%20GLM-4F46E5?style=for-the-badge)](https://z.ai)
+  [![Falcon TII](https://img.shields.io/badge/Falcon%20TII-0E7490?style=for-the-badge)](https://falconllm.tii.ae)
+  [![Qwen](https://img.shields.io/badge/Qwen-615CED?style=for-the-badge&logo=qwen&logoColor=white)](https://chat.qwen.ai)
 
-## 🧩 RTD — Replica Technical Development
+  [![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com)
+  [![Grok](https://img.shields.io/badge/Grok-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.ai)
 
-**RTD (Replica Technical Development)** is my cross-project approach to rebuilding websites through independent technical implementations. It is not limited to school websites: any website replica I develop using a distinct architecture, technology stack, system design, interface implementation, or infrastructure can carry the `-rtd` project identity.
+</div>
 
-The replica does not need to use the same technology as its source website. RTD describes the engineering and development approach behind the rebuild, not an official relationship with the original site or organization.
+---
 
-For clarity, RTD projects should identify themselves as independent replicas, respect the original owners' rights and third-party licenses, and provide a clearly labeled link to the original website when appropriate. The original source link is a navigation option, not an automatic redirect.
+## 🔧 RTD & CI
+
+### 🏗️ RTD — Replica Technical Development
+
+**RTD** is my cross-project approach to rebuilding websites through independent technical implementations. Any website replica I develop using a distinct architecture, technology stack, system design, interface implementation, or infrastructure can carry the `-rtd` project identity — the replica does not need to use the same technology as its source.
+
+RTD describes the engineering approach, not an official relationship with the original site. RTD projects identify themselves as independent replicas, respect the original owners' rights and third-party licenses, and provide a clearly labeled link to the original website when appropriate.
 
 **Example:** [SMKN 1 Mandau RTD](https://github.com/TKJ-Team-SMKN1/smkn1mandau-replika-rtd) · [Replica website](https://smkn1mandau.vercel.app/) · [Original school website](https://smkn1mandau.sch.id/)
 
-## 🧭 CI — Concept Independent
+### 💡 CI — Concept Independent
 
-**CI (Concept Independent)** is my approach to developing an original, independently designed website concept for a specific organization, studio, or project. Unlike RTD, CI is not a reconstruction of an existing website; it starts from a proposed direction and is shaped around the intended project's needs.
+**CI** is my approach to developing an original, independently designed website concept for a specific organization, studio, or project. Unlike RTD, CI is not a reconstruction of an existing website; it starts from a proposed direction shaped around the project's needs.
 
-### Current concept: FureedomFur Studio
-
-I am exploring an independent website concept for **FureedomFur Studio**, with the goal of proposing a platform direction that could be discussed with the studio.
+**Current concept: FureedomFur Studio** — exploratory stage, **not** an approved client project.
 
 - **Classification:** CI — Concept Independent.
-- **Current stage:** Concept / exploratory; not an approved client project.
-- **Relationship:** No formal partnership, appointment, or authorization is implied.
-- **Branding and assets:** Studio names, logos, visual identity, and other protected materials will only be used in a public or official-facing implementation with the studio's permission.
-- **Next step:** Seek explicit written approval and align the scope, content, design direction, and publication responsibilities before presenting anything as an official studio website.
+- **Relationship:** no formal partnership, appointment, or authorization is implied.
+- **Branding and assets:** studio names, logos, and protected materials will only be used in a public or official-facing implementation with the studio's permission.
+- **Next step:** seek explicit written approval and align scope, content, design direction, and publication responsibilities before presenting anything as an official studio website.
 
-This concept is independently initiated. It must not be represented as the studio's official website or as an endorsement, partnership, or commissioned project unless the studio explicitly authorizes that status.
+This concept is independently initiated and must not be represented as the studio's official website, endorsement, partnership, or commissioned project unless the studio explicitly authorizes that status.
 
 ---
 
-## 🛠️ Skills & Learning
+## 📚 Skills & Learning
 
 I separate hands-on familiarity from topics I am still learning.
 
@@ -180,20 +168,16 @@ I separate hands-on familiarity from topics I am still learning.
 | AI & tooling | AI-assisted workflows, MCP project development | ML concepts, model inference, evaluation |
 | Creative | Motion graphics, GFX, intro design, video editing | Workflow refinement and production quality |
 
----
-
 ## 📱 Development Environment
 
-My workflow is Android-first and uses a mobile development setup.
+My workflow is Android-first and mobile-based.
 
-- **Device workflow:** Android.
-- **Editor:** Acode.
-- **Terminal:** Termux.
+- **Device / editor / terminal:** Android · Acode · Termux.
 - **Linux environments:** Alpine Linux and other PRoot environments.
-- **Development support:** GitHub, Google Colab, and browser-based tools.
+- **Support:** GitHub, Google Colab, and browser-based tools.
 - **Languages and shell:** JavaScript, HTML, CSS, Bash, and Python experiments.
 
-Tool availability can vary by project and environment; not every repository is built or tested on the same device.
+Tool availability varies by project and environment; not every repository is built or tested on the same device.
 
 ---
 
@@ -212,14 +196,18 @@ Tool availability can vary by project and environment; not every repository is b
 
 <div align="center">
 
-  <img src="https://hanzet22-github-stats-extended.vercel.app/api?username=Hanzet22" alt="HyperGaruda GitHub statistics" />
-  <img src="https://hanzet22-github-stats-extended.vercel.app/api/top-langs?username=Hanzet22" alt="HyperGaruda most used languages" />
+  <a href="https://hanzet22-github-stats-extended.vercel.app/">
+    <img src="https://hanzet22-github-stats-extended.vercel.app/api?username=Hanzet22" alt="HyperGaruda GitHub statistics" />
+  </a>
+  <a href="https://hanzet22-github-stats-extended.vercel.app/">
+    <img src="https://hanzet22-github-stats-extended.vercel.app/api/top-langs?username=Hanzet22" alt="HyperGaruda most used languages" />
+  </a>
 
 </div>
 
 ---
 
-## 🏎️ Interests
+## 🏁 Interests
 
 - FIA World Endurance Championship (WEC)
 - IMSA
@@ -230,7 +218,7 @@ Tool availability can vary by project and environment; not every repository is b
 
 ---
 
-## 📚 Academic Identity
+## 🎓 Academic Identity
 
 <p align="center">
   <b>ORCID:</b> <a href="https://orcid.org/0009-0007-2735-991X">0009-0007-2735-991X</a><br/>
@@ -241,47 +229,70 @@ Tool availability can vary by project and environment; not every repository is b
 
 ---
 
-## 🌐 Socials & Online Profiles
+## 🌐 Socials & Contact
+
+**Profiles**
 
 - **Instagram:** [@muhamad_farhannn_](https://www.instagram.com/muhamad_farhannn_/)
-- **Threads:** [@muhamad_farhannn_](https://www.threads.com/@muhamad_farhannn_)
+- **Threads:** [@muhamad_farhannn_](https://www.threads.com/@muhamad_farhannn_/)
 - **LinkedIn:** [Muhammad Farhan](https://www.linkedin.com/in/muhammad-farhan-a08897439/)
 - **Behance:** [farhanzet_22](https://www.behance.net/farhanzet_22)
 - **Douyin:** [HyperGaruda](https://v.douyin.com/ECQLLZK3pbY/)
 - **GitHub:** [@Hanzet22](https://github.com/Hanzet22)
 
-## 📬 Contact
+**Contact**
 
+- **Project / TKJ Email:** [hypergarudatkj@gmail.com](mailto:hypergarudatkj@gmail.com) — preferred for project and rights matters.
 - **Personal Email:** [farhanzet4@gmail.com](mailto:farhanzet4@gmail.com)
-- **Project / TKJ Email:** [hypergarudatkj@gmail.com](mailto:hypergarudatkj@gmail.com)
 - **Telegram:** [@Hypergaruda](https://t.me/Hypergaruda)
-- **Discord (personal):** `hgi.id`
-- **Discord (official):** `hgi_official`
+- **Discord (personal):** `hgi.id` · **Discord (official):** `hgi_official`
 
-For project questions, bug reports, or collaboration, please use a public repository issue or email.
-
-**More contact options, including WhatsApp, are available through the [HyperGaruda Link Hub](https://hypergaruda-next.netlify.app/).**
+For project questions, bug reports, or collaboration, please use a public repository issue or email. More contact options, including WhatsApp, are available through the [HyperGaruda Link Hub](https://hypergaruda-next.netlify.app/).
 
 ---
 
-## 🤝 Credits, Contributors & Upstream Acknowledgements
+## 🤝 Credits & Upstream Acknowledgements
 
-- **Project maintainer:** [@Hanzet22](https://github.com/Hanzet22).
-- **Security-Audit-MCP-Ver:** independently implemented workflow inspired by [Cloudflare's Security Audit Skill](https://github.com/cloudflare/security-audit-skill). This project is not affiliated with or endorsed by Cloudflare; upstream material retains its own licence and notices.
-- **HG-ESR-NET:** builds on upstream Real-ESRGAN work by **Xintao Wang** ([`@xinntao`](https://github.com/xinntao)) and the [Spandrel](https://github.com/chaiNNer-org/spandrel) architecture ecosystem. See the repository's licence and attribution files.
-- **AI-assisted workflow:** Claude, OpenAI, and OpenRouter may be used as development tools where applicable. Providers are not represented as project owners or human co-authors.
+I build on open-source projects, published research, and community contributions. Relevant upstream projects and maintainers are credited in each repository's `ATTRIBUTIONS.md`; these acknowledgements do **not** imply sponsorship, partnership, or endorsement.
 
-I only add GitHub @mentions when a person's account and contribution can be verified from repository records or explicit attribution. No speculative collaborator tags are added.
+- **Super-resolution upstream:** [@xinntao](https://github.com/xinntao) (Real-ESRGAN) and the [Spandrel](https://github.com/chaiNNer-org/spandrel) architecture ecosystem by [@XPixelGroup](https://github.com/XPixelGroup) / [@chaiNNer-org](https://github.com/chaiNNer-org); see [@joeyballentine](https://github.com/joeyballentine), [@RunDevelopment](https://github.com/RunDevelopment), and [@bilibili](https://github.com/bilibili).
+- **Security-audit workflow reference:** independently implemented workflow inspired by [Cloudflare's Security Audit Skill](https://github.com/cloudflare/security-audit-skill). Not affiliated with or endorsed by Cloudflare; upstream material retains its own license and notices.
+- **Scraping/runtime dependencies:** [@cheeriojs](https://github.com/cheeriojs), [@motdotla](https://github.com/motdotla), [@expressjs](https://github.com/expressjs), [@whitequark](https://github.com/whitequark), and [@microsoft](https://github.com/microsoft).
+- **Upstream feedback note:** [@2ji3150](https://github.com/2ji3150) is thanked in the [upstream Real-ESRGAN feedback notes](https://github.com/xinntao/Real-ESRGAN/blob/master/docs/feedback.md) for feedback linked to [issue #131](https://github.com/xinntao/Real-ESRGAN/issues/131) — an upstream acknowledgement, not evidence of a contribution to HG-ESR-NET.
+- **AI-assisted workflow:** ChatGPT, Claude, Copilot, and other platforms listed above may be used as development tools where applicable. Providers are not represented as project owners or human co-authors.
+
+I only add GitHub @mentions when a person's account and contribution can be verified from repository records or explicit attribution. No speculative collaborator tags are added. Check each project's attribution and license files for the exact scope of material used — if an entry is inaccurate, let me know so it can be corrected.
 
 ---
 
 ## 🏁 Motto
 
-> Born To Young.  
-> Pushing The Limits for Better.  
-> Keep Learning. Keep Sharing.  
-> Vorsprung Durch Technik.  
+> Born To Young.
+> Pushing The Limits for Better.
+> Keep Learning. Keep Sharing.
+> Vorsprung Durch Technik.
 > Teruslah berkarya, walau jalannya tidak selalu mulus.
+
+---
+
+## ⚖ Rights, Attribution & Takedown Notice
+
+If you believe a repository I maintain contains material that infringes your copyright, violates a license, misattributes your work, or uses an asset without appropriate permission, please report it.
+
+**How to report:** email [hypergarudatkj@gmail.com](mailto:hypergarudatkj@gmail.com) with the subject **`Rights / Attribution Review`** and include:
+
+1. The exact repository URL and affected file path(s), commit(s), or asset URL(s).
+2. Identification of the work you own or are authorized to represent, and its original source where possible.
+3. The basis of the concern (e.g., missing attribution, incompatible license, unauthorized asset use).
+4. The specific resolution requested and a reliable reply address.
+
+Please do not publish private information, credentials, or sensitive evidence in a public issue. Reports are reviewed in good faith; depending on the evidence, outcomes may include attribution correction, replacement, removal while under review, or an explanation of why the material appears to be properly licensed. A report is not an automatic finding of infringement, and no fixed response or removal timeline is promised.
+
+For formal copyright complaints about content hosted on GitHub, rights holders may use [GitHub's official DMCA takedown process](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy) — GitHub, not this profile, administers that process. Submit accurate, good-faith claims only; knowingly false or misleading claims can have consequences.
+
+See [TAKEDOWN_POLICY.md](./TAKEDOWN_POLICY.md) for the full procedure, scope, and limitations.
+
+---
 
 <div align="center">
 
@@ -290,31 +301,3 @@ I only add GitHub @mentions when a person's account and contribution can be veri
   <img src="https://komarev.com/ghpvc/?username=Hanzet22&style=for-the-badge&label=Profile%20Views" alt="Profile views" />
 
 </div>
-
----
-
----
-
-## ⚠️ Development Notice
-
-Several projects are temporarily delayed because my OpenRouter token access is currently unavailable / disrupted. Development will resume as access is restored. This may affect AI-powered features and related project timelines.
-
----
-
-## ⚖️ Rights, Attribution & Takedown Requests
-
-If you believe a repository contains material that infringes your copyright, violates a license, misattributes your work, or uses an asset without appropriate permission, please contact me so I can review it.
-
-**For a useful report, include:**
-1. The exact repository URL and affected file path(s) or asset URL(s).
-2. A description of the work you own or are authorized to represent.
-3. The reason you believe the material should be removed, replaced, or re-attributed.
-4. The specific resolution requested and a reliable way to contact you.
-
-Please do not publish private information, credentials, or sensitive evidence in a public issue. Use the project email listed above for private correspondence. I will review good-faith reports, verify the relevant source and license history, and take appropriate action where warranted. A report is not an automatic finding of infringement, and no fixed response or removal timeline is promised.
-
-For formal copyright complaints involving content hosted on GitHub, rights holders may also use [GitHub's official DMCA takedown process](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy). This profile notice does not replace GitHub's process or legal requirements. Please submit accurate, good-faith claims only; knowingly false or misleading claims can have consequences.
-
-See [TAKEDOWN_POLICY.md](./TAKEDOWN_POLICY.md) for the full project-level procedure and scope.
-
----
