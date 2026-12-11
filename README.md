@@ -27,14 +27,29 @@
 
 ## ⚡ 30-Second Read
 
-> **Who:** 海鹏 鸟神 — **HyperGaruda** ([@Hanzet22](https://github.com/Hanzet22)), TKJ (computer networking) student.
-> **What I do:** build open-source tools — security-audit workflows, scraping workbenches, super-resolution inference, and web projects — Android-first with Termux + PRoot Linux.
-> **Flagship:** [Security-Audit-MCP-Ver](https://github.com/Hanzet22/Security-Audit-MCP-Ver) · [FurFinder](https://github.com/Hanzet22/FurFinder) · [Sekereper](https://github.com/Hanzet22/Sekereper) · [HG-ESR-NET](https://github.com/Hanzet22/HG-ESR-NET).
-> **AI:** hybrid workflows across ChatGPT, Claude, Copilot, Mistral, Qwen, DeepSeek, GLM, and more — see [All Around the AI World](#-all-around-the-ai-world).
-> **Working with me:** use a public repo issue or [email](mailto:hypergarudatkj@gmail.com). Status labels describe development state, **not** release promises.
-> **Motto:** *Pushing The Limits for Better.*
+| | |
+|---|---|
+| 👤 **Who** | 海鹏 鸟神 — **HyperGaruda** ([@Hanzet22](https://github.com/Hanzet22)), TKJ (computer networking) student |
+| 🛠️ **Builds** | Security-audit workflows, scraping workbenches, super-resolution inference, web projects — Android-first (Termux + PRoot Linux) |
+| 🚀 **Flagship** | [Security-Audit-MCP-Ver](https://github.com/Hanzet22/Security-Audit-MCP-Ver) · [FurFinder](https://github.com/Hanzet22/FurFinder) · [Sekereper](https://github.com/Hanzet22/Sekereper) · [HG-ESR-NET](https://github.com/Hanzet22/HG-ESR-NET) |
+| 🤖 **AI** | Hybrid workflows across 14 platforms — [All Around the AI World](#-all-around-the-ai-world) |
+| 📬 **Contact** | Public repo issue or [hypergarudatkj@gmail.com](mailto:hypergarudatkj@gmail.com) |
+| 🏁 **Motto** | *Pushing The Limits for Better.* |
 
-**Navigate:** [About](#-about) · [Featured Projects](#-featured-projects) · [Projects & Experiments](#-projects--experiments) · [All Around the AI World](#-all-around-the-ai-world) · [RTD & CI](#-rtd--ci) · [Skills](#-skills--learning) · [Current Focus](#-current-focus) · [Statistics](#-github-statistics) · [Academic & Socials](#-academic-identity) · [Contact](#-socials--contact) · [Credits](#-credits--upstream-acknowledgements) · [Takedown Notice](#-rights-attribution--takedown-notice)
+Status labels describe development state, **not** release promises.
+
+## 📑 Table of Contents
+
+| | |
+|---|---|
+| [👋 About](#-about) | [🔧 RTD & CI](#-rtd--ci) |
+| [🚀 Featured Projects](#-featured-projects) | [📚 Skills & Learning](#-skills--learning) |
+| [🧪 Projects & Experiments](#-projects--experiments) | [📱 Development Environment](#-development-environment) |
+| [🤖 All Around the AI World](#-all-around-the-ai-world) | [🎯 Current Focus](#-current-focus) |
+| [📊 GitHub Statistics](#-github-statistics) | [🏁 Interests](#-interests) |
+| [🎓 Academic Identity](#-academic-identity) | [🌐 Socials & Contact](#-socials--contact) |
+| [🤝 Credits](#-credits--upstream-acknowledgements) | [🏁 Motto](#-motto) |
+| [⚖ Takedown Notice](#-rights-attribution--takedown-notice) | |
 
 ---
 
@@ -57,14 +72,14 @@ I prefer learning by building, testing, documenting, and improving projects step
 
 | Project | Purpose | Status / Tracking |
 |---|---|---|
-| [Security-Audit-MCP-Ver](https://github.com/Hanzet22/Security-Audit-MCP-Ver) | Read-only, evidence-led source-code security audit workflow exposed through MCP. | **v0.3.1** · [Releases](https://github.com/Hanzet22/Security-Audit-MCP-Ver/releases) · [Issues](https://github.com/Hanzet22/Security-Audit-MCP-Ver/issues) |
+| [Security-Audit-MCP-Ver](https://github.com/Hanzet22/Security-Audit-MCP-Ver) | Read-only, evidence-led source-code security audit workflow exposed through MCP. | **v0.5.0** · [Releases](https://github.com/Hanzet22/Security-Audit-MCP-Ver/releases) · [Issues](https://github.com/Hanzet22/Security-Audit-MCP-Ver/issues) |
 | [FurFinder](https://github.com/Hanzet22/FurFinder) | Global furry-community discovery platform with source transparency, moderation, and privacy safeguards. | **MVP development** · [Issues](https://github.com/Hanzet22/FurFinder/issues) |
-| [Sekereper](https://github.com/Hanzet22/Sekereper) | HANZET-SCRAPER: modular HTTP(S) scraping and crawl workbench with structured exports and URL safety controls. | **v3.7.0** · [Releases](https://github.com/Hanzet22/Sekereper/releases) · [Changelog](https://github.com/Hanzet22/Sekereper/blob/main/CHANGELOG.md) |
-| [HG-ESR-NET](https://github.com/Hanzet22/HG-ESR-NET) | Universal image super-resolution inference engine with automatic architecture detection. | **v1.2.0** · [Releases](https://github.com/Hanzet22/HG-ESR-NET/releases) · [Version history](https://github.com/Hanzet22/HG-ESR-NET/blob/main/VERSION.md) |
-| [FurCon Compliance Audit](https://github.com/Hanzet22/furcon-compliance-audit) | Hermes Agent skill for preliminary reviews of furry convention Terms & Conditions and Codes of Conduct. | **v1.2.0** · [Releases](https://github.com/Hanzet22/furcon-compliance-audit/releases) · [Changelog](https://github.com/Hanzet22/furcon-compliance-audit/blob/main/CHANGELOG.md) |
+| [Sekereper](https://github.com/Hanzet22/Sekereper) | HANZET-SCRAPER: modular HTTP(S) scraping and crawl workbench with structured exports and URL safety controls. | **v3.7.0** · [Repository](https://github.com/Hanzet22/Sekereper) |
+| [HG-ESR-NET](https://github.com/Hanzet22/HG-ESR-NET) | Universal image super-resolution inference engine with automatic architecture detection. | **v1.3.22** · [Releases](https://github.com/Hanzet22/HG-ESR-NET/releases) · [Version history](https://github.com/Hanzet22/HG-ESR-NET/blob/main/VERSION.md) |
+| [FurCon Compliance Audit](https://github.com/Hanzet22/furcon-compliance-audit) | Hermes Agent skill for preliminary reviews of furry convention Terms & Conditions and Codes of Conduct. | **v2.0.0** (source) · [Changelog](https://github.com/Hanzet22/furcon-compliance-audit/blob/main/CHANGELOG.md) |
 | [HyperAI Backend](https://github.com/Hanzet22/hyperai-openrouter-backend) | AI web-client backend using Vercel Functions and OpenRouter. | **Temporarily delayed** · [Issues](https://github.com/Hanzet22/hyperai-openrouter-backend/issues) |
 
-Release and tag pages are the source of truth for published versions. Status labels describe the current development state, not a promised release date. Definitions and the expanded tracker live in [PROJECT_STATUS.md](./PROJECT_STATUS.md).
+GitHub release pages are the source of truth for published versions; where no release exists yet, the repository's README or changelog documents the current version. Status labels describe the current development state, not a promised release date. Definitions and the expanded tracker live in [PROJECT_STATUS.md](./PROJECT_STATUS.md).
 
 > **⚠️ Development Notice** — several projects are temporarily delayed because my OpenRouter token access is currently unavailable / disrupted. Development resumes as access is restored. This may affect AI-powered features and related timelines.
 
@@ -108,25 +123,16 @@ The AI platforms, models, and labs I use, test, or explore across my hybrid deve
 
 <div align="center">
 
-  [![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white)](https://chatgpt.com)
-  [![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://claude.ai)
-  [![Copilot](https://img.shields.io/badge/Copilot-1F6FEB?style=for-the-badge&logo=githubcopilot&logoColor=white)](https://github.com/features/copilot)
-  [![Meta AI](https://img.shields.io/badge/Meta%20AI-0668E1?style=for-the-badge&logo=meta&logoColor=white)](https://www.meta.ai)
-
-  [![Cohere](https://img.shields.io/badge/Cohere-39594D?style=for-the-badge&logo=cohere&logoColor=white)](https://cohere.com)
-  [![Thinking Machines](https://img.shields.io/badge/Thinking%20Machines-111827?style=for-the-badge)](https://thinkingmachines.ai)
-  [![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA%20Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://build.nvidia.com)
-  [![Kimi](https://img.shields.io/badge/Kimi-0F62FE?style=for-the-badge)](https://www.kimi.com)
-
-  [![Mistral](https://img.shields.io/badge/Mistral-FA520F?style=for-the-badge&logo=mistralai&logoColor=white)](https://mistral.ai)
-  [![Z AI GLM](https://img.shields.io/badge/Z%20AI%20GLM-4F46E5?style=for-the-badge)](https://z.ai)
-  [![Falcon TII](https://img.shields.io/badge/Falcon%20TII-0E7490?style=for-the-badge)](https://falconllm.tii.ae)
-  [![Qwen](https://img.shields.io/badge/Qwen-615CED?style=for-the-badge&logo=qwen&logoColor=white)](https://chat.qwen.ai)
-
-  [![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com)
-  [![Grok](https://img.shields.io/badge/Grok-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.ai)
+| | | | |
+|---|---|---|---|
+| [<img src="https://www.google.com/s2/favicons?domain=chatgpt.com&sz=64" width="26" valign="middle" alt="ChatGPT logo" /> **ChatGPT**](https://chatgpt.com) | [<img src="https://cdn.simpleicons.org/anthropic/D97757" width="26" valign="middle" alt="Claude logo" /> **Claude**](https://claude.ai) | [<img src="https://cdn.simpleicons.org/githubcopilot/1F6FEB" width="26" valign="middle" alt="GitHub Copilot logo" /> **Copilot**](https://github.com/features/copilot) | [<img src="https://cdn.simpleicons.org/metaai/0668E1" width="26" valign="middle" alt="Meta AI logo" /> **Meta AI**](https://www.meta.ai) |
+| [<img src="https://www.google.com/s2/favicons?domain=cohere.com&sz=64" width="26" valign="middle" alt="Cohere logo" /> **Cohere**](https://cohere.com) | [<img src="https://www.google.com/s2/favicons?domain=thinkingmachines.ai&sz=64" width="26" valign="middle" alt="Thinking Machines logo" /> **Thinking Machines**](https://thinkingmachines.ai) | [<img src="https://cdn.simpleicons.org/nvidia/76B900" width="26" valign="middle" alt="NVIDIA logo" /> **NVIDIA Nemotron**](https://build.nvidia.com) | [<img src="https://cdn.simpleicons.org/kimi/0F62FE" width="26" valign="middle" alt="Kimi logo" /> **Kimi**](https://www.kimi.com) |
+| [<img src="https://cdn.simpleicons.org/mistralai/FA520F" width="26" valign="middle" alt="Mistral logo" /> **Mistral**](https://mistral.ai) | [<img src="https://cdn.simpleicons.org/zdotai/4F46E5" width="26" valign="middle" alt="Z AI logo" /> **Z AI GLM**](https://z.ai) | [<img src="https://www.google.com/s2/favicons?domain=falconllm.tii.ae&sz=64" width="26" valign="middle" alt="Falcon TII logo" /> **Falcon TII**](https://falconllm.tii.ae) | [<img src="https://cdn.simpleicons.org/qwen/615CED" width="26" valign="middle" alt="Qwen logo" /> **Qwen**](https://chat.qwen.ai) |
+| [<img src="https://cdn.simpleicons.org/deepseek/4D6BFE" width="26" valign="middle" alt="DeepSeek logo" /> **DeepSeek**](https://www.deepseek.com) | [<img src="https://cdn.simpleicons.org/x/7D8A99" width="26" valign="middle" alt="Grok logo" /> **Grok**](https://x.ai) | | |
 
 </div>
+
+Logos load directly from the [Simple Icons CDN](https://cdn.simpleicons.org) and site favicons. All names and logos are trademarks of their respective owners.
 
 ---
 
