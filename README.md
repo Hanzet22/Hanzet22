@@ -32,7 +32,7 @@
 | 👤 **Who** | 海鹏 鸟神 — **HyperGaruda** ([@Hanzet22](https://github.com/Hanzet22)), TKJ (computer networking) student |
 | 🛠️ **Builds** | Security-audit workflows, scraping workbenches, super-resolution inference, web projects — Android-first (Termux + PRoot Linux) |
 | 🚀 **Flagship** | [Security-Audit-MCP-Ver](https://github.com/Hanzet22/Security-Audit-MCP-Ver) · [FurFinder](https://github.com/Hanzet22/FurFinder) · [Sekereper](https://github.com/Hanzet22/Sekereper) · [HG-ESR-NET](https://github.com/Hanzet22/HG-ESR-NET) |
-| 🤖 **AI** | Hybrid workflows across 14 platforms — [All Around the AI World](#-all-around-the-ai-world) |
+| 🤖 **AI** | Hybrid workflows across 16 platforms from 7 countries — [All Around the AI World](#-all-around-the-ai-world) |
 | 📬 **Contact** | Public repo issue or [hypergarudatkj@gmail.com](mailto:hypergarudatkj@gmail.com) |
 | 🏁 **Motto** | *Pushing The Limits for Better.* |
 
@@ -119,20 +119,23 @@ Other repositories include Android experiments, metadata tooling, and networking
 
 ## 🤖 All Around the AI World
 
-The AI platforms, models, and labs I use, test, or explore across my hybrid development workflows. Listing here does **not** imply affiliation, partnership, or endorsement.
+The AI platforms, models, and labs I use, test, or explore across my hybrid development workflows, grouped by country of origin. Listing here does **not** imply affiliation, partnership, or endorsement.
 
 <div align="center">
 
-| | | | |
-|---|---|---|---|
-| [<img src="https://www.google.com/s2/favicons?domain=chatgpt.com&sz=64" width="26" valign="middle" alt="ChatGPT logo" /> **ChatGPT**](https://chatgpt.com) | [<img src="https://cdn.simpleicons.org/anthropic/D97757" width="26" valign="middle" alt="Claude logo" /> **Claude**](https://claude.ai) | [<img src="https://cdn.simpleicons.org/githubcopilot/1F6FEB" width="26" valign="middle" alt="GitHub Copilot logo" /> **Copilot**](https://github.com/features/copilot) | [<img src="https://cdn.simpleicons.org/metaai/0668E1" width="26" valign="middle" alt="Meta AI logo" /> **Meta AI**](https://www.meta.ai) |
-| [<img src="https://www.google.com/s2/favicons?domain=cohere.com&sz=64" width="26" valign="middle" alt="Cohere logo" /> **Cohere**](https://cohere.com) | [<img src="https://www.google.com/s2/favicons?domain=thinkingmachines.ai&sz=64" width="26" valign="middle" alt="Thinking Machines logo" /> **Thinking Machines**](https://thinkingmachines.ai) | [<img src="https://cdn.simpleicons.org/nvidia/76B900" width="26" valign="middle" alt="NVIDIA logo" /> **NVIDIA Nemotron**](https://build.nvidia.com) | [<img src="https://cdn.simpleicons.org/kimi/0F62FE" width="26" valign="middle" alt="Kimi logo" /> **Kimi**](https://www.kimi.com) |
-| [<img src="https://cdn.simpleicons.org/mistralai/FA520F" width="26" valign="middle" alt="Mistral logo" /> **Mistral**](https://mistral.ai) | [<img src="https://cdn.simpleicons.org/zdotai/4F46E5" width="26" valign="middle" alt="Z AI logo" /> **Z AI GLM**](https://z.ai) | [<img src="https://www.google.com/s2/favicons?domain=tii.ae&sz=64" width="26" valign="middle" alt="Falcon TII logo" /> **Falcon TII**](https://falconllm.tii.ae) | [<img src="https://cdn.simpleicons.org/qwen/615CED" width="26" valign="middle" alt="Qwen logo" /> **Qwen**](https://chat.qwen.ai) |
-| [<img src="https://cdn.simpleicons.org/deepseek/4D6BFE" width="26" valign="middle" alt="DeepSeek logo" /> **DeepSeek**](https://www.deepseek.com) | [<img src="https://cdn.simpleicons.org/x/7D8A99" width="26" valign="middle" alt="Grok logo" /> **Grok**](https://x.ai) | | |
+| Origin | Platforms |
+|---|---|
+| 🇺🇸 United States | [<img src="https://www.google.com/s2/favicons?domain=chatgpt.com&sz=64" width="24" valign="middle" alt="ChatGPT logo" /> **ChatGPT** (OpenAI)](https://chatgpt.com) · [<img src="https://www.google.com/s2/favicons?domain=claude.ai&sz=64" width="24" valign="middle" alt="Claude logo" /> **Claude** (Anthropic)](https://claude.ai) · [<img src="https://www.google.com/s2/favicons?domain=github.com&sz=64" width="24" valign="middle" alt="GitHub Copilot logo" /> **Copilot** (GitHub)](https://github.com/features/copilot) · [<img src="https://www.google.com/s2/favicons?domain=meta.ai&sz=64" width="24" valign="middle" alt="Meta AI logo" /> **Meta AI**](https://www.meta.ai) · [<img src="https://www.google.com/s2/favicons?domain=thinkingmachines.ai&sz=64" width="24" valign="middle" alt="Thinking Machines logo" /> **Thinking Machines**](https://thinkingmachines.ai) · [<img src="https://www.google.com/s2/favicons?domain=nvidia.com&sz=64" width="24" valign="middle" alt="NVIDIA logo" /> **NVIDIA Nemotron**](https://build.nvidia.com) · [<img src="https://www.google.com/s2/favicons?domain=x.ai&sz=64" width="24" valign="middle" alt="Grok logo" /> **Grok** (xAI)](https://x.ai) |
+| 🇨🇳 China | [<img src="https://www.google.com/s2/favicons?domain=kimi.com&sz=64" width="24" valign="middle" alt="Kimi logo" /> **Kimi** (Moonshot AI)](https://www.kimi.com) · [<img src="https://www.google.com/s2/favicons?domain=z.ai&sz=64" width="24" valign="middle" alt="Z AI logo" /> **Z AI GLM**](https://z.ai) · [<img src="https://www.google.com/s2/favicons?domain=qwen.ai&sz=64" width="24" valign="middle" alt="Qwen logo" /> **Qwen** (Alibaba)](https://chat.qwen.ai) · [<img src="https://www.google.com/s2/favicons?domain=deepseek.com&sz=64" width="24" valign="middle" alt="DeepSeek logo" /> **DeepSeek**](https://www.deepseek.com) |
+| 🇫🇷 France | [<img src="https://www.google.com/s2/favicons?domain=mistral.ai&sz=64" width="24" valign="middle" alt="Mistral logo" /> **Mistral**](https://mistral.ai) |
+| 🇨🇦 Canada | [<img src="https://www.google.com/s2/favicons?domain=cohere.com&sz=64" width="24" valign="middle" alt="Cohere logo" /> **Cohere**](https://cohere.com) |
+| 🇦🇪 UAE | [<img src="https://www.google.com/s2/favicons?domain=tii.ae&sz=64" width="24" valign="middle" alt="Falcon TII logo" /> **Falcon TII**](https://falconllm.tii.ae) |
+| 🇰🇷 South Korea | [<img src="https://www.google.com/s2/favicons?domain=upstage.ai&sz=64" width="24" valign="middle" alt="Upstage AI logo" /> **Upstage AI**](https://www.upstage.ai) |
+| 🇯🇵 Japan | [<img src="https://www.google.com/s2/favicons?domain=sakana.ai&sz=64" width="24" valign="middle" alt="Sakana AI logo" /> **Sakana AI**](https://sakana.ai) |
 
 </div>
 
-Logos load directly from the [Simple Icons CDN](https://cdn.simpleicons.org) and site favicons. All names and logos are trademarks of their respective owners.
+Logos load via each platform's favicon. All names and logos are trademarks of their respective owners.
 
 ---
 
