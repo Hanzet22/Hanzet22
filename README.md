@@ -72,6 +72,8 @@ I prefer learning by building, testing, documenting, and improving projects step
 
 | Project | Purpose | Status / Tracking |
 |---|---|---|
+| [YouTube Downloader](https://github.com/Hanzet22/YouTube-Downloader) | Advanced Google Colab media downloader built around yt-dlp, FFmpeg, and Deno. Supports video/audio workflows, resolution and codec routes, remux/transcode, batch downloads, subtitles, SponsorBlock, metadata, and Google Drive output. | **v2.4 Full** · [Colab notebook](https://colab.research.google.com/github/Hanzet22/YouTube-Downloader/blob/main/New_Download.ipynb) · [Issues](https://github.com/Hanzet22/YouTube-Downloader/issues) |
+| [YouTube Downloader Simple](https://github.com/Hanzet22/YouTube-Downloader-simple) | Minimal Google Colab YouTube downloader: paste a URL, automatically select the best available quality, merge streams to MKV, and optionally save to Google Drive. | **v2.0 Simple** · [Colab notebook](https://colab.research.google.com/github/Hanzet22/YouTube-Downloader-simple/blob/main/New_Yt_downloader_simple.ipynb) · [Issues](https://github.com/Hanzet22/YouTube-Downloader-simple/issues) |
 | [Security-Audit-MCP-Ver](https://github.com/Hanzet22/Security-Audit-MCP-Ver) | Read-only, evidence-led source-code security audit workflow exposed through MCP. | **v0.5.0** · [Releases](https://github.com/Hanzet22/Security-Audit-MCP-Ver/releases) · [Issues](https://github.com/Hanzet22/Security-Audit-MCP-Ver/issues) |
 | [FurFinder](https://github.com/Hanzet22/FurFinder) | Global furry-community discovery platform with source transparency, moderation, and privacy safeguards. | **MVP development** · [Issues](https://github.com/Hanzet22/FurFinder/issues) |
 | [Sekereper](https://github.com/Hanzet22/Sekereper) | HANZET-SCRAPER: modular HTTP(S) scraping and crawl workbench with structured exports and URL safety controls. | **v3.7.0** · [Repository](https://github.com/Hanzet22/Sekereper) |
@@ -82,7 +84,6 @@ I prefer learning by building, testing, documenting, and improving projects step
 GitHub release pages are the source of truth for published versions; where no release exists yet, the repository's README or changelog documents the current version. Status labels describe the current development state, not a promised release date. Definitions and the expanded tracker live in [PROJECT_STATUS.md](./PROJECT_STATUS.md).
 
 > **⚠️ Development Notice** — several projects are temporarily delayed because my OpenRouter token access is currently unavailable / disrupted. Development resumes as access is restored. This may affect AI-powered features and related timelines.
-
 ---
 
 ## 🧪 Projects & Experiments
