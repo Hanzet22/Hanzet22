@@ -28,7 +28,14 @@
     },
     "stats": {
       "enabled": true,
-      "show": ["contributions", "commits", "prs", "issues", "stars", "streak"]
+      "show": [
+        "contributions",
+        "commits",
+        "prs",
+        "issues",
+        "stars",
+        "streak"
+      ]
     },
     "streak": {
       "enabled": true
@@ -38,20 +45,41 @@
       "categories": [
         {
           "category": "Languages & Scripting",
-          "skills": ["Rust", "Python", "TypeScript", "JavaScript", "Bash"]
+          "skills": [
+            "Rust",
+            "Python",
+            "TypeScript",
+            "JavaScript",
+            "Bash"
+          ]
         },
         {
           "category": "Systems & Networking",
-          "skills": ["Linux", "Android", "Termux", "IPv4", "IPv6"]
+          "skills": [
+            "Linux",
+            "Android",
+            "Termux",
+            "IPv4",
+            "IPv6"
+          ]
         },
         {
           "category": "Tools & Platforms",
-          "skills": ["Git", "GitHub Actions", "MCP", "Vercel", "Google Colab"]
+          "skills": [
+            "Git",
+            "GitHub Actions",
+            "MCP",
+            "Vercel",
+            "Google Colab"
+          ]
         }
       ]
     },
     "socials": {
       "enabled": true
+    },
+    "graph": {
+      "enabled": false
     }
   },
   "output": {
