@@ -147,7 +147,7 @@ Example: [SMKN 1 Mandau RTD](https://github.com/TKJ-Team-SMKN1/smkn1mandau-repli
 
 CI is my label for an original website concept made for a particular idea or organization. It starts with a proposed design direction rather than rebuilding an existing website.
 
-[FureedomFur Studio](https://github.com/Hanzet22) was explored as a concept direction. It is not an approved client project or an official studio website. Names, logos, and other protected materials need permission before official use. A concept should only be presented as an organization's official site if that organization has authorized it.
+FureedomFur Studio was explored as a concept direction. It is not an approved client project or an official studio website. Names, logos, and other protected materials need permission before official use. A concept should only be presented as an organization's official site if that organization has authorized it.
 
 ---
 
