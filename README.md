@@ -67,7 +67,7 @@ I prefer learning by building, testing, documenting, and improving projects step
 
 ## 🚀 Featured Projects
 
-These are the projects receiving the most attention in my current development cycle. This is a featured shortlist, not the complete project inventory; other experiments, forks, paused work, and historical repositories remain listed in the catalogue below.
+These projects represent my current engineering focus and selected work. The list is intentionally selective; additional experiments and historical repositories are catalogued below.
 
 | Project | Purpose | Current focus / tracking |
 |---|---|---|
@@ -84,7 +84,7 @@ For implementation details, release history, licensing, and current status, refe
 
 ## 🧪 Projects & Experiments
 
-This section is the wider project catalogue: additional builds, experiments, forks, and research repositories beyond the featured projects. Their activity levels differ. Some are ongoing, while others are paused, experimental, archived, or kept as historical references.
+This catalogue preserves additional projects, experiments, forks, and research repositories that do not necessarily represent active flagship work. Some may be archived, paused, experimental, or retained as historical references.
 
 ### Media, download & automation tools
 
@@ -129,7 +129,7 @@ Some entries above are forks or learning references, not original software autho
 
 ## 🤖 All Around the AI World
 
-A directory of AI platforms, model providers, and research labs that I use, test, or keep an eye on during development. Entries are grouped by origin or primary association for easier reference. Being listed here does **not** mean I am affiliated with, partnered with, sponsored by, or endorsing that provider. Names, access, and availability can change.
+The AI platforms, models, and labs I use, test, or explore across hybrid development workflows, grouped by their origin or primary association. A listing does **not** imply affiliation, partnership, endorsement, or sponsorship. Availability and product names can change over time.
 
 | Origin / association | Platforms |
 |---|---|
@@ -143,7 +143,7 @@ A directory of AI platforms, model providers, and research labs that I use, test
 | 🇯🇵 Japan | [Sakana AI](https://sakana.ai) |
 | 🇲🇾 Malaysia | [ILMU](https://www.ilmu.ai/) |
 
-This is a personal reference list, not a ranking and not a claim that every service is part of my day-to-day workflow. Each provider controls its own product availability, access conditions, and terms.
+This is a personal exploration list, not a ranking or a claim that every service is currently active in my workflow. Product availability, access, and terms are determined by each provider.
 
 ---
 
@@ -151,9 +151,9 @@ This is a personal reference list, not a ranking and not a claim that every serv
 
 ### 🏗️ RTD — Replica Technical Development
 
-**RTD (Replica Technical Development)** is the approach I use when rebuilding a website as an independent technical implementation. An RTD project may use a different architecture, technology stack, system design, interface implementation, or infrastructure from the source website. The point is to study and implement the experience independently; matching the original technology is not a requirement.
+**RTD** is my cross-project approach to rebuilding websites through independent technical implementations. A website replica developed with a distinct architecture, technology stack, system design, interface implementation, or infrastructure can carry the **-rtd** project identity. The replica does not need to use the same technology as its source.
 
-RTD is an engineering label, not a claim of ownership or an official relationship with the original website. Every RTD project should:
+RTD describes an engineering approach, not an official relationship with the original website. RTD projects should:
 
 - Identify themselves as independent replicas.
 - Respect original owners' rights and third-party licenses.
@@ -164,7 +164,7 @@ RTD is an engineering label, not a claim of ownership or an official relationshi
 
 ### 💡 CI — Concept Independent
 
-**CI (Concept Independent)** describes an original website concept designed independently for an organization, studio, or project. Unlike RTD, it is not a recreation of an existing website. It starts with a proposed direction and is shaped around the intended project's needs.
+**CI** is my approach to developing an original, independently designed website concept for a specific organization, studio, or project. Unlike RTD, CI is not a reconstruction of an existing website; it starts from a proposed direction shaped around the project's needs.
 
 **FureedomFur Studio** was previously explored as a concept direction. It should be treated as exploratory work, **not** an approved client project or official studio website.
 
@@ -179,7 +179,7 @@ A concept must not be represented as an official website, endorsement, partnersh
 
 ## 📚 Skills & Learning
 
-This table separates tools and topics I have already worked with from the areas I am still developing. It is a snapshot of my learning progress, not a certification list or a claim of mastery.
+I distinguish practical familiarity from topics I am still learning. This is a learning snapshot, not a claim of professional certification or mastery.
 
 | Area | Hands-on / explored | Learning / improving |
 |---|---|---|
@@ -195,7 +195,7 @@ This table separates tools and topics I have already worked with from the areas 
 
 ## 📱 Development Environment
 
-My development setup is Android-first. I do most of my mobile-side work on Android and use hosted services when a task needs more resources or tooling than the local environment can provide.
+My workflow is Android-first and mobile-based, supported by cloud services when local resources are limited.
 
 - **Primary environment:** Android.
 - **Terminal / Linux:** Termux with PRoot Linux environments.
@@ -220,7 +220,7 @@ Tool availability varies by project and environment. Not every repository is bui
 
 ## 📊 GitHub Extensions & Live Widgets
 
-The profile integrates **five distinct extensions**, each maintained as a separate project and responsible for a different part of the profile experience. They are intentionally kept separate rather than presented as one combined widget. Live images depend on their deployment, workflow, and upstream data source, so temporary outages or stale output are possible.
+This profile uses **five separate extensions**. Each extension has its own repository and serves a different purpose. Live services and generated images may occasionally be unavailable; endpoint availability does not guarantee that every upstream data provider is healthy.
 
 ### 1. GitHub Stats Extended
 
@@ -245,7 +245,7 @@ Repository: [Hanzet22/metrics](https://github.com/Hanzet22/metrics) · Upstream:
 
 [![GitHub contribution activity graph](https://github-activity-graph-five.vercel.app/graph?username=Hanzet22&theme=github-compact&days=30)](https://github.com/Hanzet22/github-readme-activity-graph)
 
-Shows public contribution activity across a rolling 30-day view. It is a visualization of GitHub activity, not a measure of code quality or project impact.
+Displays public contribution activity over a recent 30-day window.
 
 Repository: [Hanzet22/github-readme-activity-graph](https://github.com/Hanzet22/github-readme-activity-graph) · Upstream: [Ashutosh00710/github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph).
 
@@ -255,7 +255,7 @@ Repository: [Hanzet22/github-readme-activity-graph](https://github.com/Hanzet22/
   <img src="https://weather-readme-widget-eta.vercel.app/api/weather" alt="Experimental live weather snapshot; the image may be unavailable if the service or weather provider is unavailable" width="100%" />
 </a>
 
-This extension generates a weather SVG using the OpenWeather API. **Experimental status:** the production response and live payload still require consistent validation before I consider the integration stable. Treat the image as best-effort output, not a guaranteed live service.
+This widget generates a weather SVG using the OpenWeather API. **Experimental:** the production endpoint still needs consistent response and live-payload validation before this integration can be considered stable.
 
 Repository: [Hanzet22/weather-readme-widget](https://github.com/Hanzet22/weather-readme-widget) · Upstream: [saumiko/weather-readme-widget](https://github.com/saumiko/weather-readme-widget).
 
@@ -270,7 +270,7 @@ Repository: [Hanzet22/weather-readme-widget](https://github.com/Hanzet22/weather
   </a>
 </div>
 
-A separate generated profile layout with a hero area, overview, contribution information, and technology-stack presentation.
+A separate generated profile view featuring a hero section, overview, contribution details, and technology stack.
 
 [Open the complete Profile Aura preview](PROFILE_AURA.md).
 
@@ -332,7 +332,7 @@ For project questions, bug reports, or collaboration, use a public repository is
 
 ## 🤝 Credits & Upstream Acknowledgements
 
-My projects build on open-source software, published research, and work shared by the wider developer community. The relevant upstream projects and maintainers should be documented in the corresponding repository's ATTRIBUTIONS.md, NOTICE, or license files. These acknowledgements are credits only; they do **not** imply sponsorship, partnership, or endorsement.
+I build on open-source projects, published research, and community contributions. Relevant upstream projects and maintainers should be credited in each repository's ATTRIBUTIONS.md, NOTICE, or license files. These acknowledgements do **not** imply sponsorship, partnership, or endorsement.
 
 - **Super-resolution upstream:** [@xinntao](https://github.com/xinntao) (Real-ESRGAN) and the [Spandrel](https://github.com/chaiNNer-org/spandrel) architecture ecosystem by [@XPixelGroup](https://github.com/XPixelGroup) / [@chaiNNer-org](https://github.com/chaiNNer-org); see [@joeyballentine](https://github.com/joeyballentine), [@RunDevelopment](https://github.com/RunDevelopment), and [@bilibili](https://github.com/bilibili).
 - **Security-audit workflow reference:** independently implemented workflow inspired by [Cloudflare's Security Audit Skill](https://github.com/cloudflare/security-audit-skill). Not affiliated with or endorsed by Cloudflare; upstream material retains its own license and notices.
@@ -340,7 +340,7 @@ My projects build on open-source software, published research, and work shared b
 - **Upstream feedback note:** [@2ji3150](https://github.com/2ji3150) is thanked in the [upstream Real-ESRGAN feedback notes](https://github.com/xinntao/Real-ESRGAN/blob/master/docs/feedback.md) for feedback linked to [issue #131](https://github.com/xinntao/Real-ESRGAN/issues/131). This is an upstream acknowledgement, not evidence of a contribution to HG-ESR-NET.
 - **AI-assisted workflow:** AI platforms listed above may be used as development tools where applicable. Providers are not represented as project owners or human co-authors.
 
-I use GitHub @mentions only when the account and the relevant contribution can be verified through repository records or explicit attribution. I do not add speculative collaborator tags. The exact scope of third-party material must be checked against each project's attribution and license files. If an acknowledgement is inaccurate, it should be corrected.
+I only add GitHub @mentions when a person's account and contribution can be verified from repository records or explicit attribution. No speculative collaborator tags are added. Check each project's attribution and license files for the exact scope of material used. If an entry is inaccurate, it should be corrected.
 
 ---
 
@@ -356,7 +356,7 @@ I use GitHub @mentions only when the account and the relevant contribution can b
 
 ## ⚖ Rights, Attribution & Takedown Notice
 
-If you believe a repository I maintain contains copyrighted material used without permission, a license violation, incorrect attribution, or an asset that should not be there, please send a report so the issue can be reviewed.
+If you believe a repository I maintain contains material that infringes your copyright, violates a license, misattributes your work, or uses an asset without appropriate permission, please report it.
 
 **How to report:** email [hypergarudatkj@gmail.com](mailto:hypergarudatkj@gmail.com) with the subject **Rights / Attribution Review** and include:
 
@@ -365,7 +365,7 @@ If you believe a repository I maintain contains copyrighted material used withou
 3. The basis of the concern (for example, missing attribution, incompatible license, or unauthorized asset use).
 4. The specific resolution requested and a reliable reply address.
 
-Please do not publish private information, credentials, or sensitive evidence in a public issue. Reports are reviewed in good faith and against the information provided. Depending on the evidence, the result may be an attribution fix, asset replacement, temporary removal during review, or an explanation of why the material appears to be covered by the applicable license. A report by itself is not proof of infringement, and I do not promise a fixed response or removal deadline.
+Please do not publish private information, credentials, or sensitive evidence in a public issue. Reports are reviewed in good faith. Depending on the evidence, outcomes may include attribution correction, replacement, removal while under review, or an explanation of why the material appears to be properly licensed. A report is not an automatic finding of infringement, and no fixed response or removal timeline is promised.
 
 For formal copyright complaints about content hosted on GitHub, rights holders may use [GitHub's official DMCA takedown process](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy). GitHub, not this profile, administers that process. Submit accurate, good-faith claims only; knowingly false or misleading claims can have consequences.
 
