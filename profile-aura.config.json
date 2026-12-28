@@ -1,0 +1,64 @@
+{
+  "github": {
+    "username": "Hanzet22"
+  },
+  "profile": {
+    "name": "HyperGaruda",
+    "username": "Hanzet22",
+    "roles": [
+      "TKJ Student",
+      "Open Source Developer",
+      "Android-first Builder"
+    ],
+    "bio": "Building practical open-source tools across Rust, Python, web development, Linux, and networking.",
+    "company": "Independent",
+    "website": "https://hypergaruda-next.netlify.app",
+    "socials": {
+      "github": "https://github.com/Hanzet22",
+      "linkedin": "https://www.linkedin.com/in/muhammad-farhan-a08897439/",
+      "email": "mailto:hypergarudatkj@gmail.com"
+    }
+  },
+  "theme": "void-dark",
+  "template": "editorial-hero",
+  "sections": {
+    "hero": {
+      "enabled": true,
+      "style": "magazine"
+    },
+    "stats": {
+      "enabled": true,
+      "show": ["contributions", "commits", "prs", "issues", "stars", "streak"]
+    },
+    "streak": {
+      "enabled": true
+    },
+    "techStack": {
+      "enabled": true,
+      "categories": [
+        {
+          "category": "Languages & Scripting",
+          "skills": ["Rust", "Python", "TypeScript", "JavaScript", "Bash"]
+        },
+        {
+          "category": "Systems & Networking",
+          "skills": ["Linux", "Android", "Termux", "IPv4", "IPv6"]
+        },
+        {
+          "category": "Tools & Platforms",
+          "skills": ["Git", "GitHub Actions", "MCP", "Vercel", "Google Colab"]
+        }
+      ]
+    },
+    "socials": {
+      "enabled": true
+    }
+  },
+  "output": {
+    "readmePath": "PROFILE_AURA.md",
+    "assetsDir": ".github/assets/generated",
+    "heroSvgFilename": "hero.svg",
+    "statsSvgFilename": "stats.svg"
+  },
+  "plugins": []
+}
