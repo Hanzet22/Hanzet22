@@ -83,7 +83,7 @@ Repository: [Hanzet22/metrics](https://github.com/Hanzet22/metrics) · Upstream:
 
 ### 3. Contribution Activity Graph
 
-[![GitHub contribution activity graph](https://github-activity-graph-21ecr18qy-hypergarudas-projects.vercel.app/graph?username=Hanzet22&theme=github-compact&days=30)](https://github.com/Hanzet22/github-readme-activity-graph)
+[![GitHub contribution activity graph](https://github-activity-graph-five.vercel.app/graph?username=Hanzet22&theme=github-compact&days=30)](https://github.com/Hanzet22/github-readme-activity-graph)
 
 Displays public contribution activity over a recent 30-day window.
 
@@ -91,8 +91,8 @@ Repository: [Hanzet22/github-readme-activity-graph](https://github.com/Hanzet22/
 
 ### 4. Weather Snapshot
 
-<a href="https://weather-readme-widget-hypergarudas-projects.vercel.app/api/weather">
-  <img src="https://weather-readme-widget-hypergarudas-projects.vercel.app/api/weather" alt="Experimental live weather snapshot; the image may be unavailable if the service or weather provider is unavailable" width="100%" />
+<a href="https://weather-readme-widget-eta.vercel.app/api/weather">
+  <img src="https://weather-readme-widget-eta.vercel.app/api/weather" alt="Experimental live weather snapshot; the image may be unavailable if the service or weather provider is unavailable" width="100%" />
 </a>
 
 This widget generates a weather SVG using the OpenWeather API. **Experimental:** the production endpoint still needs consistent response validation before this integration can be considered stable.
