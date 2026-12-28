@@ -259,7 +259,7 @@ Repository: [Hanzet22/metrics](https://github.com/Hanzet22/metrics) · Upstream:
 
 ### 3. Contribution Activity Graph
 
-[![GitHub contribution activity graph](https://github-activity-graph-five.vercel.app/graph?username=Hanzet22&theme=github-compact&days=30)](https://github.com/Hanzet22/github-readme-activity-graph)
+[![GitHub contribution activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Hanzet22&theme=github-compact&days=30)](https://github.com/Hanzet22/github-readme-activity-graph)
 
 Displays public contribution activity over a recent 30-day window.
 
