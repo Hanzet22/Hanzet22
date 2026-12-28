@@ -72,11 +72,15 @@ These projects represent my current engineering focus and selected work. The lis
 | Project | Purpose | Current focus / tracking |
 |---|---|---|
 | [ReManim](https://github.com/Hanzet22/ReManim) | Cross-platform animation-engine development combining Rust with existing Manim ecosystems. | Rust core, package ecosystem, and compatibility work |
-| [HG-ESR-NET](https://github.com/Hanzet22/HG-ESR-NET) | Universal image super-resolution inference engine with automatic architecture detection. | v1.3.x, inference workflows, and architecture compatibility |
+| [HG-ESR-NET](https://github.com/Hanzet22/HG-ESR-NET) | Universal image super-resolution inference engine with automatic architecture detection. | v1.3.x · [Releases](https://github.com/Hanzet22/HG-ESR-NET/releases) · [Version history](https://github.com/Hanzet22/HG-ESR-NET/blob/main/VERSION.md) |
 | [ExambroDX](https://github.com/Hanzet22/ExambroDX) | Standalone Android exam-browser project. | Browser-engine integration, platform support, and UX |
-| [Security-Audit-MCP-Ver](https://github.com/Hanzet22/Security-Audit-MCP-Ver) | Read-only, evidence-led source-code security audit workflow exposed through MCP. | Audit quality, evidence traceability, and reproducibility |
-| [FurFinder](https://github.com/Hanzet22/FurFinder) | Community-discovery platform designed around source transparency, moderation, and privacy considerations. | MVP development |
+| [Security-Audit-MCP-Ver](https://github.com/Hanzet22/Security-Audit-MCP-Ver) | Read-only, evidence-led source-code security audit workflow exposed through MCP. | [Releases](https://github.com/Hanzet22/Security-Audit-MCP-Ver/releases) · [Issues](https://github.com/Hanzet22/Security-Audit-MCP-Ver/issues) · Audit quality and reproducibility |
+| [FurFinder](https://github.com/Hanzet22/FurFinder) | Community-discovery platform designed around source transparency, moderation, and privacy considerations. | MVP development · [Issues](https://github.com/Hanzet22/FurFinder/issues) |
 | [Sekereper](https://github.com/Hanzet22/Sekereper) | HANZET-SCRAPER: modular HTTP(S) scraping and crawl workbench. | Structured extraction, URL safety, and maintainability |
+| [YouTube Downloader](https://github.com/Hanzet22/YouTube-Downloader) | Advanced Google Colab media downloader built around yt-dlp, FFmpeg, and Deno, including video/audio workflows, quality and codec routes, remux/transcode, batch downloads, subtitles, SponsorBlock, metadata, and Google Drive output. | [Colab notebook](https://colab.research.google.com/github/Hanzet22/YouTube-Downloader/blob/main/New_Download.ipynb) · [Issues](https://github.com/Hanzet22/YouTube-Downloader/issues) |
+| [YouTube Downloader Simple](https://github.com/Hanzet22/YouTube-Downloader-simple) | Minimal Google Colab downloader with automatic quality selection, MKV output, and optional Google Drive saving. | [Colab notebook](https://colab.research.google.com/github/Hanzet22/YouTube-Downloader-simple/blob/main/New_Yt_downloader_simple.ipynb) · [Issues](https://github.com/Hanzet22/YouTube-Downloader-simple/issues) |
+| [FurCon Compliance Audit](https://github.com/Hanzet22/furcon-compliance-audit) | Hermes Agent skill for preliminary reviews of furry convention Terms & Conditions and Codes of Conduct. | [Changelog](https://github.com/Hanzet22/furcon-compliance-audit/blob/main/CHANGELOG.md) |
+| [HyperAI Backend](https://github.com/Hanzet22/hyperai-openrouter-backend) | AI web-client backend using Vercel Functions and OpenRouter. | Temporarily delayed · [Issues](https://github.com/Hanzet22/hyperai-openrouter-backend/issues) |
 
 For implementation details, release history, licensing, and current status, refer to each repository. Development focus does not imply a release date or guarantee.
 
@@ -131,17 +135,21 @@ Some entries above are forks or learning references, not original software autho
 
 The AI platforms, models, and labs I use, test, or explore across hybrid development workflows, grouped by their origin or primary association. A listing does **not** imply affiliation, partnership, endorsement, or sponsorship. Availability and product names can change over time.
 
-| Origin / association | Platforms |
+| Origin | Platforms |
 |---|---|
-| 🇮🇩 Indonesia | [Sahabat-AI](https://chat.sahabat-ai.com/) · [Official site](https://sahabat-ai.com/) |
-| 🇺🇸 United States | [ChatGPT](https://chatgpt.com) (OpenAI) · [Claude](https://claude.ai) (Anthropic) · [GitHub Copilot](https://github.com/features/copilot) · [Meta AI](https://www.meta.ai) · [Thinking Machines](https://thinkingmachines.ai) · [NVIDIA Nemotron](https://build.nvidia.com) · [Grok](https://x.ai) |
-| 🇨🇳 China | [Kimi](https://www.kimi.com) (Moonshot AI) · [Z AI / GLM](https://z.ai) · [Qwen](https://chat.qwen.ai) · [DeepSeek](https://www.deepseek.com) · [Manus](https://manus.im) |
-| 🇫🇷 France | [Mistral AI](https://mistral.ai) |
-| 🇨🇦 Canada | [Cohere](https://cohere.com) |
-| 🇦🇪 United Arab Emirates | [Falcon LLM](https://falconllm.tii.ae) (TII) |
-| 🇰🇷 South Korea | [Upstage AI](https://www.upstage.ai) |
-| 🇯🇵 Japan | [Sakana AI](https://sakana.ai) |
-| 🇲🇾 Malaysia | [ILMU](https://www.ilmu.ai/) |
+| 🇮🇩 Indonesia | [<img src="https://chat.sahabat-ai.com/web_assets/fav_icon/favicon-96x96.png" width="24" valign="middle" alt="Sahabat-AI favicon" /> **Sahabat-AI**](https://chat.sahabat-ai.com/) · [Official site](https://sahabat-ai.com/) |
+| 🇺🇸 United States | [<img src="https://www.google.com/s2/favicons?domain=chatgpt.com&sz=64" width="24" valign="middle" alt="ChatGPT logo" /> **ChatGPT** (OpenAI)](https://chatgpt.com) · [<img src="https://www.google.com/s2/favicons?domain=claude.ai&sz=64" width="24" valign="middle" alt="Claude logo" /> **Claude** (Anthropic)](https://claude.ai) · [<img src="https://www.google.com/s2/favicons?domain=github.com&sz=64" width="24" valign="middle" alt="GitHub Copilot logo" /> **Copilot** (GitHub)](https://github.com/features/copilot) · [<img src="https://www.google.com/s2/favicons?domain=meta.ai&sz=64" width="24" valign="middle" alt="Meta AI logo" /> **Meta AI**](https://www.meta.ai) · [<img src="https://www.google.com/s2/favicons?domain=thinkingmachines.ai&sz=64" width="24" valign="middle" alt="Thinking Machines logo" /> **Thinking Machines**](https://thinkingmachines.ai) · [<img src="https://www.google.com/s2/favicons?domain=nvidia.com&sz=64" width="24" valign="middle" alt="NVIDIA logo" /> **NVIDIA Nemotron**](https://build.nvidia.com) · [<img src="https://www.google.com/s2/favicons?domain=x.ai&sz=64" width="24" valign="middle" alt="Grok logo" /> **Grok** (xAI)](https://x.ai) |
+| 🇨🇳 China | [<img src="https://www.google.com/s2/favicons?domain=kimi.com&sz=64" width="24" valign="middle" alt="Kimi logo" /> **Kimi** (Moonshot AI)](https://www.kimi.com) · [<img src="https://www.google.com/s2/favicons?domain=z.ai&sz=64" width="24" valign="middle" alt="Z AI logo" /> **Z AI GLM**](https://z.ai) · [<img src="https://www.google.com/s2/favicons?domain=qwen.ai&sz=64" width="24" valign="middle" alt="Qwen logo" /> **Qwen** (Alibaba)](https://chat.qwen.ai) · [<img src="https://www.google.com/s2/favicons?domain=deepseek.com&sz=64" width="24" valign="middle" alt="DeepSeek logo" /> **DeepSeek**](https://www.deepseek.com) · [<img src="https://www.manus.im/icon.svg?icon.2kbcs13ndm9it.svg" width="24" valign="middle" alt="Manus AI favicon" /> **Manus AI** (China-origin; Singapore HQ)](https://manus.im) |
+| 🇫🇷 France | [<img src="https://www.google.com/s2/favicons?domain=mistral.ai&sz=64" width="24" valign="middle" alt="Mistral logo" /> **Mistral**](https://mistral.ai) |
+| 🇨🇦 Canada | [<img src="https://www.google.com/s2/favicons?domain=cohere.com&sz=64" width="24" valign="middle" alt="Cohere logo" /> **Cohere**](https://cohere.com) |
+| 🇦🇪 UAE | [<img src="https://falconllm.tii.ae/favicon-32x32.png" width="24" valign="middle" alt="Falcon LLM favicon" /> **Falcon TII**](https://falconllm.tii.ae) |
+| 🇰🇷 South Korea | [<img src="https://www.google.com/s2/favicons?domain=upstage.ai&sz=64" width="24" valign="middle" alt="Upstage AI logo" /> **Upstage AI**](https://www.upstage.ai) |
+| 🇯🇵 Japan | [<img src="https://www.google.com/s2/favicons?domain=sakana.ai&sz=64" width="24" valign="middle" alt="Sakana AI logo" /> **Sakana AI**](https://sakana.ai) |
+| 🇲🇾 Malaysia | [<img src="https://www.ilmu.ai/favicon-32.png" width="24" valign="middle" alt="ILMUchat favicon" /> **ILMUchat**](https://www.ilmu.ai/) |
+
+</div>
+
+Logos load via each platform's favicon. All names and logos are trademarks of their respective owners.
 
 This is a personal exploration list, not a ranking or a claim that every service is currently active in my workflow. Product availability, access, and terms are determined by each provider.
 
@@ -324,6 +332,8 @@ Research and academic identifiers are provided for profile reference. They do no
 
 - **Project email:** [hypergarudatkj@gmail.com](mailto:hypergarudatkj@gmail.com) — preferred for project, bug-report, and rights matters.
 - **Telegram:** [@Hypergaruda](https://t.me/Hypergaruda)
+- **Personal email:** [farhanzet4@gmail.com](mailto:farhanzet4@gmail.com)
+- **Discord (personal):** `hgi.id` · **Discord (official):** `hgi_official`
 - **Portfolio / Link Hub:** [hypergaruda-next.netlify.app](https://hypergaruda-next.netlify.app/)
 
 For project questions, bug reports, or collaboration, use a public repository issue or the project email. Additional contact options are available through the Link Hub.
