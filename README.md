@@ -46,6 +46,10 @@ See the repositories for implementation details, release history, licenses, and 
   <img src="https://hanzet22-github-stats-extended.vercel.app/api/top-langs?username=Hanzet22&layout=compact&langs_count=8" alt="HyperGaruda top languages" />
 </a>
 
+### GitHub Metrics
+
+<img src="github-metrics.svg" alt="GitHub Metrics overview for HyperGaruda" width="100%" />
+
 ### Contribution activity
 
 [![GitHub activity graph](https://github-activity-graph-21ecr18qy-hypergarudas-projects.vercel.app/graph?username=Hanzet22&theme=github-compact&days=30)](https://github.com/Hanzet22/github-readme-activity-graph)
