@@ -14,30 +14,53 @@
 
 ## About
 
-I'm a vocational student in **Teknik Komputer dan Jaringan (TKJ)**, exploring software development, networking, Linux, and open-source engineering through practical projects.
+I'm a vocational student focused on **Computer and Network Engineering (TKJ)**. I learn software development, networking, Linux, and open-source engineering by building and maintaining practical projects.
 
-My workflow is **Android-first**: I build and maintain projects with Android, Termux/PRoot Linux, Acode, GitHub, and browser-based development tools.
+My development workflow is **Android-first**, using Android, Termux/PRoot Linux, Acode, GitHub, and browser-based tools.
 
-- **Approach:** practical experimentation, evidence-led testing, and clear documentation.
-- **Interests:** developer tooling, security reviews, image processing, web applications, and infrastructure.
-- **Principle:** *Pushing The Limits for Better.*
+- **Working style:** practical experimentation, evidence-led testing, and clear documentation.
+- **Areas of interest:** developer tools, security reviews, image processing, web applications, and infrastructure.
+- **Guiding principle:** *Pushing The Limits for Better.*
 
 ## Featured Projects
 
-| Project | What it does | Current focus |
-|---|---|---|
-| [ReManim](https://github.com/Hanzet22/ReManim) | Cross-platform animation engine work combining Rust and existing Manim ecosystems. | Rust core and package ecosystem |
-| [HG-ESR-NET](https://github.com/Hanzet22/HG-ESR-NET) | Universal image super-resolution inference engine with automatic architecture detection. | v1.3.x; inference and architecture support |
-| [ExambroDX](https://github.com/Hanzet22/ExambroDX) | Standalone Android exam-browser project. | Browser engine and UX |
-| [Security-Audit-MCP-Ver](https://github.com/Hanzet22/Security-Audit-MCP-Ver) | Read-only, evidence-led source-code security audit workflow exposed through MCP. | Audit quality and evidence traceability |
-| [FurFinder](https://github.com/Hanzet22/FurFinder) | Community discovery platform with moderation and privacy considerations. | MVP development |
-| [Sekereper](https://github.com/Hanzet22/Sekereper) | Modular HTTP(S) scraping and crawl workbench. | Structured extraction and URL safety |
+Projects currently receiving attention or representing my main areas of work:
 
-See the repositories for implementation details, release history, licenses, and current status. Development labels are not release promises.
+### [ReManim](https://github.com/Hanzet22/ReManim)
+Cross-platform animation-engine development combining Rust with existing Manim ecosystems.
+
+**Focus:** Rust core and package ecosystem.
+
+### [HG-ESR-NET](https://github.com/Hanzet22/HG-ESR-NET)
+An image super-resolution inference engine with automatic architecture detection.
+
+**Focus:** v1.3.x, inference workflows, and architecture compatibility.
+
+### [ExambroDX](https://github.com/Hanzet22/ExambroDX)
+A standalone Android exam-browser project.
+
+**Focus:** browser engine integration and user experience.
+
+### [Security-Audit-MCP-Ver](https://github.com/Hanzet22/Security-Audit-MCP-Ver)
+A read-only, evidence-led source-code security audit workflow exposed through MCP.
+
+**Focus:** audit quality and evidence traceability.
+
+### [FurFinder](https://github.com/Hanzet22/FurFinder)
+A community-discovery platform designed with moderation and privacy considerations.
+
+**Focus:** MVP development.
+
+### [Sekereper](https://github.com/Hanzet22/Sekereper)
+A modular HTTP(S) scraping and crawl workbench.
+
+**Focus:** structured extraction and URL safety.
+
+For implementation details, release history, licensing, and the latest project status, refer to each repository. Development focus does not imply a release date or guarantee.
 
 ## GitHub Extensions & Live Widgets
 
-Five independently maintained extensions power this section. Each has a separate purpose and source repository.
+This profile uses five separate extensions. Each extension has its own repository and serves a different purpose. Live services and generated images may occasionally be unavailable.
 
 ### 1. GitHub Stats Extended
 
@@ -45,16 +68,16 @@ Five independently maintained extensions power this section. Each has a separate
   <img src="https://hanzet22-github-stats-extended.vercel.app/api?username=Hanzet22&show_icons=true&rank_icon=github" alt="GitHub statistics for Hanzet22" />
 </a>
 <a href="https://github.com/Hanzet22/github-stats-extended">
-  <img src="https://hanzet22-github-stats-extended.vercel.app/api/top-langs?username=Hanzet22&layout=compact&langs_count=8" alt="Most-used public repository languages" />
+  <img src="https://hanzet22-github-stats-extended.vercel.app/api/top-langs?username=Hanzet22&layout=compact&langs_count=8" alt="Most-used languages in public repositories" />
 </a>
 
 Repository: [Hanzet22/github-stats-extended](https://github.com/Hanzet22/github-stats-extended) · Upstream: [stats-organization/github-stats-extended](https://github.com/stats-organization/github-stats-extended)
 
 ### 2. GitHub Metrics
 
-<img src="github-metrics.svg" alt="Automatically generated GitHub Metrics report" width="100%" />
+<img src="github-metrics.svg" alt="Generated GitHub Metrics report" width="100%" />
 
-Generated by [lowlighter/metrics](https://github.com/lowlighter/metrics), using the workflow at [metrics.yml](.github/workflows/metrics.yml). The workflow supports manual refresh from the repository's Actions tab.
+Generated with [lowlighter/metrics](https://github.com/lowlighter/metrics). The workflow is defined in [metrics.yml](.github/workflows/metrics.yml) and can be manually triggered from the repository's Actions tab.
 
 Repository: [Hanzet22/metrics](https://github.com/Hanzet22/metrics) · Upstream: [lowlighter/metrics](https://github.com/lowlighter/metrics)
 
@@ -62,17 +85,17 @@ Repository: [Hanzet22/metrics](https://github.com/Hanzet22/metrics) · Upstream:
 
 [![GitHub contribution activity graph](https://github-activity-graph-21ecr18qy-hypergarudas-projects.vercel.app/graph?username=Hanzet22&theme=github-compact&days=30)](https://github.com/Hanzet22/github-readme-activity-graph)
 
-Shows the public contribution activity graph for the recent 30-day window.
+Displays public contribution activity over a recent 30-day window.
 
 Repository: [Hanzet22/github-readme-activity-graph](https://github.com/Hanzet22/github-readme-activity-graph) · Upstream: [Ashutosh00710/github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
 ### 4. Weather Snapshot
 
 <a href="https://weather-readme-widget-hypergarudas-projects.vercel.app/api/weather">
-  <img src="https://weather-readme-widget-hypergarudas-projects.vercel.app/api/weather" alt="Weather widget — the live image may be temporarily unavailable if the weather provider or API is unavailable" width="100%" />
+  <img src="https://weather-readme-widget-hypergarudas-projects.vercel.app/api/weather" alt="Experimental live weather snapshot; the image may be unavailable if the service or weather provider is unavailable" width="100%" />
 </a>
 
-This module renders a live weather SVG through the OpenWeather API. It is marked experimental until the production endpoint consistently returns a valid SVG.
+This widget generates a weather SVG using the OpenWeather API. **Experimental:** the production endpoint still needs consistent response validation before this integration can be considered stable.
 
 Repository: [Hanzet22/weather-readme-widget](https://github.com/Hanzet22/weather-readme-widget) · Upstream: [saumiko/weather-readme-widget](https://github.com/saumiko/weather-readme-widget)
 
@@ -87,44 +110,46 @@ Repository: [Hanzet22/weather-readme-widget](https://github.com/Hanzet22/weather
   </a>
 </div>
 
-Profile Aura provides a separate generated profile view with its own hero, overview, contribution details, and technology stack. [Open the complete Profile Aura preview](PROFILE_AURA.md).
+A separate generated profile view featuring a hero section, overview, contribution details, and technology stack.
+
+[Open the complete Profile Aura preview](PROFILE_AURA.md).
 
 Repository: [Hanzet22/profile-aura](https://github.com/Hanzet22/profile-aura) · Upstream: [kalashmishra21/profile-aura](https://github.com/kalashmishra21/profile-aura)
 
 ### Extension Index
 
-| Extension | Role | Integration |
+| Extension | Purpose | Integration |
 |---|---|---|
-| GitHub Stats Extended | Stats and language cards | Live API cards |
-| GitHub Metrics | Aggregated profile analytics | Generated SVG + Actions |
+| GitHub Stats Extended | Repository statistics and language breakdown | Live API cards |
+| GitHub Metrics | Profile analytics | Generated SVG and GitHub Actions |
 | Activity Graph | Recent contribution activity | Live graph |
-| Weather Widget | Current weather snapshot | Experimental live SVG |
-| Profile Aura | Alternate generated profile layout | Local SVG assets + preview |
+| Weather Snapshot | Weather information | Experimental live SVG |
+| Profile Aura | Alternative profile presentation | Generated SVG assets and preview |
 
 ## Skills & Learning
 
-| Area | Practical work / exploration | Continuing to learn |
+| Area | Current experience | Learning direction |
 |---|---|---|
 | Programming | JavaScript, TypeScript, Python, Bash, Rust | Software architecture and performance |
-| Web | HTML, CSS, frontend tooling, APIs | Application design and maintainability |
+| Web development | HTML, CSS, frontend tooling, APIs | Application design and maintainability |
 | Systems | Android, Termux, PRoot Linux, Git | Linux administration and automation |
-| Networking | IPv4/IPv6, LAN fundamentals | Routing, switching, and infrastructure |
-| Engineering | GitHub Actions, MCP, inference workflows | Testing, observability, and security |
+| Networking | IPv4/IPv6 and LAN fundamentals | Routing, switching, and infrastructure |
+| Engineering tools | GitHub Actions, MCP, inference workflows | Testing, observability, and security |
 
 ## Development Environment
 
-- **Primary environment:** Android + Termux/PRoot Linux.
+- **Primary environment:** Android with Termux/PRoot Linux.
 - **Editors and tools:** Acode, GitHub, Google Colab, and browser-based development services.
-- **Build style:** mobile-first workflows with cloud CI when local resources are limited.
+- **Build approach:** mobile-first development, supported by cloud CI when local resources are limited.
 
-Not every project uses the same environment or has been tested on every platform.
+Environment and platform support can differ between projects; check each repository for its actual requirements.
 
 ## Current Focus
 
-- Advancing ReManim's Rust core and package publishing workflow.
+- Advancing ReManim's Rust core and package-publishing workflow.
 - Maintaining HG-ESR-NET inference and architecture compatibility.
 - Improving evidence quality and reproducibility in security-audit tooling.
-- Keeping project documentation, licensing, and third-party attribution accurate.
+- Keeping documentation, licensing, and third-party attribution accurate.
 - Strengthening networking, Linux, and software-engineering fundamentals.
 
 ## Interests
@@ -138,10 +163,10 @@ Motorsport (WEC, IMSA, NASCAR), Gran Turismo, furry communities and conventions,
 
 ## Links & Contact
 
-- **Portfolio / Link Hub:** https://hypergaruda-next.netlify.app/
-- **GitHub:** https://github.com/Hanzet22
-- **LinkedIn:** https://www.linkedin.com/in/muhammad-farhan-a08897439/
-- **Behance:** https://www.behance.net/farhanzet_22
+- **Portfolio / Link Hub:** [hypergaruda-next.netlify.app](https://hypergaruda-next.netlify.app/)
+- **GitHub:** [github.com/Hanzet22](https://github.com/Hanzet22)
+- **LinkedIn:** [Profile](https://www.linkedin.com/in/muhammad-farhan-a08897439/)
+- **Behance:** [Profile](https://www.behance.net/farhanzet_22)
 - **Project email:** [hypergarudatkj@gmail.com](mailto:hypergarudatkj@gmail.com)
 - **Telegram:** [@Hypergaruda](https://t.me/Hypergaruda)
 
@@ -149,7 +174,9 @@ For project questions, bug reports, or attribution matters, use a public reposit
 
 ## Open-Source Credits
 
-This profile includes independently maintained projects and forks of upstream open-source software. Forks retain their upstream licenses and notices. Detailed dependency and asset credits belong in each project's ATTRIBUTIONS.md, NOTICE, or license files. A fork or mention does not imply endorsement, partnership, or affiliation.
+This profile features independently maintained projects and forks of upstream open-source software. Forks retain their upstream licenses and notices. Detailed dependency and asset credits belong in each project's **ATTRIBUTIONS.md**, **NOTICE**, or license files.
+
+A fork, integration, or mention does not imply endorsement, partnership, or affiliation.
 
 ## Motto
 
