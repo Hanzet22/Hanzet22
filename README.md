@@ -54,7 +54,7 @@ See the repositories for implementation details, release history, licenses, and 
 
 - **GitHub Metrics:** workflow configuration is in [.github/workflows/metrics.yml](.github/workflows/metrics.yml). Add the repository secret METRICS_TOKEN before running it manually; the workflow generates github-metrics.svg.
 - **Profile Aura:** [open the generated preview](PROFILE_AURA.md), configured in [profile-aura.config.json](profile-aura.config.json). It stays separate from this hand-maintained README.
-- **Weather widget:** [deployment endpoint](https://weather-readme-widget-rbaa9vrmb-hypergarudas-projects.vercel.app/api/weather). Kept as an experimental link until the SVG response is independently verified.
+- **Weather widget:** [deployment endpoint](https://weather-readme-widget-hypergarudas-projects.vercel.app/api/weather). Kept as an experimental link until the SVG response is independently verified.
 
 ## Skills & Learning
 
