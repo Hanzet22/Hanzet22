@@ -90,6 +90,9 @@ For implementation details, release history, licensing, and current status, refe
 
 This catalogue preserves additional projects, experiments, forks, and research repositories that do not necessarily represent active flagship work. Some may be archived, paused, experimental, or retained as historical references.
 
+<details>
+<summary><strong>📂 Click to expand the full catalogue</strong></summary>
+
 ### Media, download & automation tools
 
 - [YouTube Downloader](https://github.com/Hanzet22/YouTube-Downloader) — Google Colab media workflow built around yt-dlp, FFmpeg, and Deno. The repository documents video/audio handling, quality and codec options, remuxing / transcoding, batch workflows, subtitles, metadata, and Google Drive output. See the [Colab notebook](https://colab.research.google.com/github/Hanzet22/YouTube-Downloader/blob/main/New_Download.ipynb) and [issues](https://github.com/Hanzet22/YouTube-Downloader/issues).
@@ -129,11 +132,16 @@ This catalogue preserves additional projects, experiments, forks, and research r
 
 Some entries above are forks or learning references, not original software authored from scratch. Their upstream licenses, notices, and attribution requirements remain applicable.
 
+</details>
+
 ---
 
 ## 🤖 All Around the AI World
 
 The AI platforms, models, and labs I use, test, or explore across hybrid development workflows, grouped by their origin or primary association. A listing does **not** imply affiliation, partnership, endorsement, or sponsorship. Availability and product names can change over time.
+
+<details>
+<summary><strong>🌍 Click to expand the full AI platforms list</strong></summary>
 
 | Origin | Platforms |
 |---|---|
@@ -147,11 +155,11 @@ The AI platforms, models, and labs I use, test, or explore across hybrid develop
 | 🇯🇵 Japan | [<img src="https://www.google.com/s2/favicons?domain=sakana.ai&sz=64" width="24" valign="middle" alt="Sakana AI logo" /> **Sakana AI**](https://sakana.ai) |
 | 🇲🇾 Malaysia | [<img src="https://www.ilmu.ai/favicon-32.png" width="24" valign="middle" alt="ILMUchat favicon" /> **ILMUchat**](https://www.ilmu.ai/) |
 
-</div>
-
 Logos load via each platform's favicon. All names and logos are trademarks of their respective owners.
 
 This is a personal exploration list, not a ranking or a claim that every service is currently active in my workflow. Product availability, access, and terms are determined by each provider.
+
+</details>
 
 ---
 
